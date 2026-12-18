@@ -1,0 +1,74 @@
+{
+	"name": "Capsula_Merc",
+	"plugin-id": "Sprite",
+	"sid": 457574965396643,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "VX",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 876552564931434
+		},
+		{
+			"name": "VY",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 414423052449581
+		},
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 116950121499136
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 12,
+						"height": 6,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 2200262,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					}
+				],
+				"sid": 474760166047424,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -30,15 +30,15 @@
 						"fileType": "image/png",
 						"imageSpriteId": 5480519,
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponta",
 								"x": 0.765625,
 								"y": 0.4814814814814815
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 128,
@@ -51,15 +51,15 @@
 						"fileType": "image/png",
 						"imageSpriteId": 6589477,
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponta",
 								"x": 0.765625,
 								"y": 0.4814814814814815
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 128,
@@ -72,15 +72,15 @@
 						"fileType": "image/png",
 						"imageSpriteId": 2798769,
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponta",
 								"x": 0.765625,
 								"y": 0.4814814814814815
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 128,
@@ -93,15 +93,15 @@
 						"fileType": "image/png",
 						"imageSpriteId": 3828268,
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponta",
 								"x": 0.765625,
 								"y": 0.4814814814814815
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					}
 				],
 				"sid": 210537420428377,

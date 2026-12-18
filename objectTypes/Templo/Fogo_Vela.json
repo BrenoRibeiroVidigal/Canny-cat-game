@@ -1,0 +1,190 @@
+{
+	"name": "Fogo_Vela",
+	"plugin-id": "Sprite",
+	"sid": 944605250394353,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 500954121368922
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 96,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.92,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4624957,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.55,
+								0.75,
+								0.55,
+								0.75,
+								0.98,
+								0.25,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.92,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9856313,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.55,
+								0.75,
+								0.55,
+								0.75,
+								0.98,
+								0.25,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.92,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7200001,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.55,
+								0.75,
+								0.55,
+								0.75,
+								0.98,
+								0.25,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.92,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7276795,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.55,
+								0.75,
+								0.55,
+								0.75,
+								0.98,
+								0.25,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.92,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7357847,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.55,
+								0.75,
+								0.55,
+								0.75,
+								0.98,
+								0.25,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 120,
+						"originX": 0.5,
+						"originY": 0.92,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1216952,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.55,
+								0.75,
+								0.55,
+								0.75,
+								0.98,
+								0.25,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 225051084613969,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 12
+			}
+		],
+		"subfolders": []
+	}
+}

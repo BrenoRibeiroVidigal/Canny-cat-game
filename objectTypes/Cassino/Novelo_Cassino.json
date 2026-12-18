@@ -48,14 +48,17 @@
 			{
 				"frames": [
 					{
-						"width": 48,
-						"height": 48,
-						"originX": 0.5,
-						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 48,
+						"height": 48,
+						"originX": 0.5,
+						"originY": 0.5,
 						"imageSpriteId": 6176884,
 						"collisionPoly": {
 							"points": [
@@ -76,20 +79,20 @@
 								0.8511,
 								0.3546
 							]
-						},
-						"useCollisionPoly": true,
-						"duration": 1,
-						"tag": ""
+						}
 					},
 					{
-						"width": 48,
-						"height": 48,
-						"originX": 0.5,
-						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 48,
+						"height": 48,
+						"originX": 0.5,
+						"originY": 0.5,
 						"imageSpriteId": 6931216,
 						"collisionPoly": {
 							"points": [
@@ -110,20 +113,20 @@
 								0.8511,
 								0.3546
 							]
-						},
-						"useCollisionPoly": true,
-						"duration": 1,
-						"tag": ""
+						}
 					},
 					{
-						"width": 48,
-						"height": 48,
-						"originX": 0.5,
-						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 48,
+						"height": 48,
+						"originX": 0.5,
+						"originY": 0.5,
 						"imageSpriteId": 4596506,
 						"collisionPoly": {
 							"points": [
@@ -144,20 +147,20 @@
 								0.8511,
 								0.3546
 							]
-						},
-						"useCollisionPoly": true,
-						"duration": 1,
-						"tag": ""
+						}
 					},
 					{
-						"width": 48,
-						"height": 48,
-						"originX": 0.5,
-						"originY": 0.5,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 48,
+						"height": 48,
+						"originX": 0.5,
+						"originY": 0.5,
 						"imageSpriteId": 7889872,
 						"collisionPoly": {
 							"points": [
@@ -178,10 +181,7 @@
 								0.8511,
 								0.3546
 							]
-						},
-						"useCollisionPoly": true,
-						"duration": 1,
-						"tag": ""
+						}
 					}
 				],
 				"sid": 725408856567094,

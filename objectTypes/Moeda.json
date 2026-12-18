@@ -4,7 +4,57 @@
 	"sid": 785415323831112,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
-	"instanceVariables": [],
+	"instanceVariables": [
+		{
+			"name": "Do_Bau",
+			"type": "number",
+			"desc": "1 = saiu do baú da sala (conta em Bau_Salas)",
+			"show": true,
+			"sid": 454133161555105
+		},
+		{
+			"name": "Voando",
+			"type": "number",
+			"desc": "voo saindo do baú",
+			"show": true,
+			"sid": 627864320496033
+		},
+		{
+			"name": "Voo",
+			"type": "number",
+			"desc": "voo saindo do baú",
+			"show": true,
+			"sid": 881497855708699
+		},
+		{
+			"name": "VX0",
+			"type": "number",
+			"desc": "voo saindo do baú",
+			"show": true,
+			"sid": 608185142794709
+		},
+		{
+			"name": "VY0",
+			"type": "number",
+			"desc": "voo saindo do baú",
+			"show": true,
+			"sid": 956152515605162
+		},
+		{
+			"name": "VX1",
+			"type": "number",
+			"desc": "voo saindo do baú",
+			"show": true,
+			"sid": 288302631996712
+		},
+		{
+			"name": "VY1",
+			"type": "number",
+			"desc": "voo saindo do baú",
+			"show": true,
+			"sid": 776903183933767
+		}
+	],
 	"behaviorTypes": [
 		{
 			"behaviorId": "Sin",
@@ -27,6 +77,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 6247495,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
@@ -41,6 +103,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 8288928,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
@@ -55,6 +129,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 5279026,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
@@ -69,6 +155,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 9979795,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
@@ -83,6 +181,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 5593436,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""
@@ -97,6 +207,18 @@
 						"exportQuality": 0.8,
 						"fileType": "image/png",
 						"imageSpriteId": 7280018,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": ""

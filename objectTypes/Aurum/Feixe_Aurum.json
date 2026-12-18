@@ -1,0 +1,208 @@
+{
+	"name": "Feixe_Aurum",
+	"plugin-id": "Sprite",
+	"sid": 223278231871687,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "K",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 331795619524365
+		},
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 261230635053058
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 1500,
+						"height": 60,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 6200671,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.35,
+								1.0,
+								0.35,
+								1.0,
+								0.65,
+								0.0,
+								0.65
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 1500,
+						"height": 60,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 6726434,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.35,
+								1.0,
+								0.35,
+								1.0,
+								0.65,
+								0.0,
+								0.65
+							]
+						}
+					}
+				],
+				"sid": 821120843514453,
+				"name": "Aviso",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 10
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 1500,
+						"height": 60,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 5462581,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.3,
+								1.0,
+								0.7,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 1500,
+						"height": 60,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 3594021,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.3,
+								1.0,
+								0.7,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 1500,
+						"height": 60,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 1769780,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.3,
+								1.0,
+								0.7,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 1500,
+						"height": 60,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 3085633,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.3,
+								1.0,
+								0.7,
+								0.0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 679173063532481,
+				"name": "Ataque",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 14
+			}
+		],
+		"subfolders": []
+	}
+}

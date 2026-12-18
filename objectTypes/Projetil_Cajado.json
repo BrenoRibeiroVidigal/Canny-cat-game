@@ -18,6 +18,27 @@
 			"desc": "UIDs já acertados por este tiro (,uid,) — o perfurante não acerta o mesmo duas vezes",
 			"show": true,
 			"sid": 154415726842512
+		},
+		{
+			"name": "Fragmento",
+			"type": "number",
+			"desc": "1 = estilhaço, pulo ou eco: não se divide nem pula de novo (itens novos)",
+			"show": true,
+			"sid": 878507688864369
+		},
+		{
+			"name": "Fator",
+			"type": "number",
+			"desc": "multiplica o dano deste tiro (1 = cheio; estilhaço e pulo 0,5; gatinho-alma 0,6)",
+			"show": true,
+			"sid": 198223464376397
+		},
+		{
+			"name": "Ricochetes",
+			"type": "number",
+			"desc": "quantas vezes ainda ricocheteia na parede (Espelho de Prata)",
+			"show": true,
+			"sid": 447535252593240
 		}
 	],
 	"behaviorTypes": [

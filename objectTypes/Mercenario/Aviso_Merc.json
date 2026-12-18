@@ -1,0 +1,34 @@
+{
+	"name": "Aviso_Merc",
+	"plugin-id": "Spritefont2",
+	"sid": 590148950067671,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Tween",
+			"name": "Interpolação",
+			"sid": 304644360353748
+		},
+		{
+			"behaviorId": "Fade",
+			"name": "Esmaecer",
+			"sid": 490130178134876
+		}
+	],
+	"effectTypes": [],
+	"image": {
+		"width": 224,
+		"height": 544,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 3050712,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

@@ -3,7 +3,8 @@
 	"events": [
 		{
 			"eventType": "comment",
-			"text": "Cutscene da descida: DC_T = tempo. O gato anda pra direita (DC_X, em px do mundo) e a câmera (DC_Cam) segue; cada camada (Descida_Camada) é uma faixa repetível de 1281 px que anda com Fator (parallax). Ao chegar no portão (DC_T = CHEGA) o gato para, o portão acende e o título aparece. Andar 1 -> 2 (Opcoes_Dados.Andar < 2): título \"ANDAR 2 / ABISMO CORROMPIDO\", portão com o olho, e corta pra Sala_Abismo_Entrada. Depois do boss do andar 2: título \"ANDAR 3 / ??? / EM BREVE\", portão com \"?\", e volta pro Menu. ESPAÇO/ENTER pula."
+			"sid": 393752043111230,
+			"text": "Cutscene da descida: DC_T = tempo. O gato anda pra direita (DC_X, em px do mundo) e a câmera (DC_Cam) segue; cada camada (Descida_Camada) é uma faixa repetível de 1281 px que anda com Fator (parallax). Ao chegar no portão (DC_T = CHEGA) o gato para, o portão acende e o título aparece. Conforme Opcoes_Dados.Andar: 1 -> título \"ANDAR 2 / ABISMO CORROMPIDO\", portão com o olho, vai pra Sala_Abismo_Entrada; 2 -> título \"ANDAR 3 / TEMPLO DO DÍZIMO\", portão com a moeda, vai pra Sala_Templo_Entrada; 3 (depois das salas do templo; o boss final ainda não existe) -> título \"CHEFE FINAL / O SENHOR DO DÍZIMO / EM BREVE\", portão com \"?\", volta pro Menu. ESPAÇO/ENTER pula."
 		},
 		{
 			"eventType": "variable",
@@ -206,7 +207,7 @@
 					"objectClass": "Descida_Titulo",
 					"sid": 971663833984327,
 					"parameters": {
-						"frame-number": "(Opcoes_Dados.Andar >= 2) ? 1 : 0"
+						"frame-number": "(Opcoes_Dados.Andar >= 3) ? 2 : ((Opcoes_Dados.Andar >= 2) ? 1 : 0)"
 					}
 				},
 				{
@@ -214,7 +215,7 @@
 					"objectClass": "Descida_Portao",
 					"sid": 791598322992389,
 					"parameters": {
-						"animation": "(Opcoes_Dados.Andar >= 2) ? \"Calmo\" : \"Calmo_Olho\"",
+						"animation": "(Opcoes_Dados.Andar >= 3) ? \"Calmo\" : ((Opcoes_Dados.Andar >= 2) ? \"Calmo_Moeda\" : \"Calmo_Olho\")",
 						"from": "beginning"
 					}
 				}
@@ -383,7 +384,7 @@
 					"objectClass": "Descida_Portao",
 					"sid": 778197580440815,
 					"parameters": {
-						"animation": "(Opcoes_Dados.Andar >= 2) ? \"Aceso\" : \"Aceso_Olho\"",
+						"animation": "(Opcoes_Dados.Andar >= 3) ? \"Aceso\" : ((Opcoes_Dados.Andar >= 2) ? \"Aceso_Moeda\" : \"Aceso_Olho\")",
 						"from": "beginning"
 					}
 				}
@@ -618,7 +619,7 @@
 							"objectClass": "System",
 							"sid": 954499254425367,
 							"parameters": {
-								"layout": "(Opcoes_Dados.Andar >= 2) ? \"Menu\" : \"Sala_Abismo_Entrada\""
+								"layout": "(Opcoes_Dados.Andar >= 3) ? \"Menu\" : ((Opcoes_Dados.Andar >= 2) ? \"Sala_Templo_Entrada\" : \"Sala_Abismo_Entrada\")"
 							}
 						}
 					],

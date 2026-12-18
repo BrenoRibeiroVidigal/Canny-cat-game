@@ -18,18 +18,30 @@
 			{
 				"frames": [
 					{
-						"width": 8,
-						"height": 8,
-						"originX": 0,
-						"originY": 0,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
 						"fileType": "image/png",
-						"imageSpriteId": 4178113,
 						"useCollisionPoly": true,
 						"duration": 1,
-						"tag": ""
+						"tag": "",
+						"width": 8,
+						"height": 8,
+						"originX": 0,
+						"originY": 0,
+						"imageSpriteId": 4178113,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
 					}
 				],
 				"sid": 554461668347152,

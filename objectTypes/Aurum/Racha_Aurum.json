@@ -1,0 +1,234 @@
+{
+	"name": "Racha_Aurum",
+	"plugin-id": "Sprite",
+	"sid": 703289048677155,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 322973370010907
+		},
+		{
+			"name": "Fase",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 187062994035598
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 2166728,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 1109888,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 9381226,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 593398595448241,
+				"name": "Aviso",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 8
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 2013761,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 2780189,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 3735887,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 320,
+						"height": 64,
+						"originX": 0.0,
+						"originY": 0.5,
+						"imageSpriteId": 9004475,
+						"collisionPoly": {
+							"points": [
+								0.0,
+								0.3,
+								1.0,
+								0.36,
+								1.0,
+								0.64,
+								0.0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 549672706079984,
+				"name": "Lava",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 12
+			}
+		],
+		"subfolders": []
+	}
+}

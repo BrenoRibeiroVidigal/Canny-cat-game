@@ -328,6 +328,240 @@
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": "pilar_abismo"
+					},
+					{
+						"width": 174,
+						"height": 168,
+						"originX": 0.5,
+						"originY": 0.9107142857142857,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9451111,
+						"collisionPoly": {
+							"points": [
+								0.0517,
+								0.5357,
+								0.9483,
+								0.5357,
+								0.9483,
+								0.9286,
+								0.0517,
+								0.9286
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "estalagmite_alta"
+					},
+					{
+						"width": 198,
+						"height": 108,
+						"originX": 0.5,
+						"originY": 0.8611111111111112,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4642248,
+						"collisionPoly": {
+							"points": [
+								0.0455,
+								0.3889,
+								0.9545,
+								0.3889,
+								0.9545,
+								0.9444,
+								0.0455,
+								0.9444
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "estalagmite_alta"
+					},
+					{
+						"width": 186,
+						"height": 102,
+						"originX": 0.5,
+						"originY": 0.8823529411764706,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1955153,
+						"collisionPoly": {
+							"points": [
+								0.0323,
+								0.3529,
+								0.9677,
+								0.3529,
+								0.9677,
+								0.9412,
+								0.0323,
+								0.9412
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "estalagmite_alta"
+					},
+					{
+						"width": 168,
+						"height": 150,
+						"originX": 0.5,
+						"originY": 0.93,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1449929,
+						"collisionPoly": {
+							"points": [
+								0.0536,
+								0.6,
+								0.9464,
+								0.6,
+								0.9464,
+								0.98,
+								0.0536,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "estalagmite_alta"
+					},
+					{
+						"width": 96,
+						"height": 228,
+						"originX": 0.5,
+						"originY": 0.94,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9488083,
+						"collisionPoly": {
+							"points": [
+								0.1,
+								0.82,
+								0.9,
+								0.82,
+								0.9,
+								0.99,
+								0.1,
+								0.99
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "pilar_templo"
+					},
+					{
+						"width": 156,
+						"height": 252,
+						"originX": 0.5,
+						"originY": 0.94,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4168095,
+						"collisionPoly": {
+							"points": [
+								0.12,
+								0.74,
+								0.88,
+								0.74,
+								0.88,
+								0.98,
+								0.12,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "estatua_shh"
+					},
+					{
+						"width": 90,
+						"height": 138,
+						"originX": 0.5,
+						"originY": 0.93,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1110074,
+						"collisionPoly": {
+							"points": [
+								0.14,
+								0.74,
+								0.86,
+								0.74,
+								0.86,
+								0.98,
+								0.14,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "braseiro"
+					},
+					{
+						"width": 96,
+						"height": 198,
+						"originX": 0.5,
+						"originY": 0.94,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9747525,
+						"collisionPoly": {
+							"points": [
+								0.1,
+								0.8,
+								0.9,
+								0.8,
+								0.9,
+								0.98,
+								0.1,
+								0.98
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "gaiola"
+					},
+					{
+						"width": 132,
+						"height": 210,
+						"originX": 0.5,
+						"originY": 0.95,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9421551,
+						"collisionPoly": {
+							"points": [
+								0.06,
+								0.84,
+								0.94,
+								0.84,
+								0.94,
+								0.99,
+								0.06,
+								0.99
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "sino_templo"
 					}
 				],
 				"sid": 512020621558384,

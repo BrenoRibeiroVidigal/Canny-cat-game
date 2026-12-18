@@ -1,0 +1,306 @@
+{
+	"name": "Bola_Penitente",
+	"plugin-id": "Sprite",
+	"sid": 854613774157238,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Dono",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 755277329257612
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7916735,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5274239,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6680467,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8499715,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 2340713,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3730907,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4069700,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 144,
+						"height": 144,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3787120,
+						"collisionPoly": {
+							"points": [
+								0.83,
+								0.5,
+								0.733,
+								0.733,
+								0.5,
+								0.83,
+								0.267,
+								0.733,
+								0.17,
+								0.5,
+								0.267,
+								0.267,
+								0.5,
+								0.17,
+								0.733,
+								0.267
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 811962973907104,
+				"name": "Animation 1",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

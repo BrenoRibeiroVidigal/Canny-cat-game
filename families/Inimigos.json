@@ -135,6 +135,41 @@
 			"desc": "",
 			"show": true,
 			"sid": 200126676602921
+		},
+		{
+			"name": "Sino",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 121652678158995
+		},
+		{
+			"name": "Contrato_T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 193174310786404
+		},
+		{
+			"name": "Escalado",
+			"type": "number",
+			"desc": "1 depois que a vida foi multiplicada pelo andar",
+			"show": true,
+			"sid": 737260295188640
+		},
+		{
+			"name": "Marca_T",
+			"type": "number",
+			"desc": "segundos que ainda está marcado pelo Selo da Luz",
+			"show": true,
+			"sid": 795047923082041
+		},
+		{
+			"name": "Queima_T",
+			"type": "number",
+			"desc": "segundos que ainda está pegando fogo (Brasa Infernal)",
+			"show": true,
+			"sid": 615395023727507
 		}
 	],
 	"behaviorTypes": [
@@ -186,6 +221,16 @@
 		"Lodo_Abismo",
 		"Olho_Abismo",
 		"Gato_Tentaculo",
-		"Gato_Corruptor"
+		"Gato_Corruptor",
+		"Gato_Penitente",
+		"Coletor_Dizimo",
+		"Gato_Sineiro",
+		"Oferenda_Viva",
+		"Gato_Contratante",
+		"Vela_Amaldicoada",
+		"Gato_Fenda",
+		"Verme_Abismo",
+		"Gato_Pregador",
+		"Relicario_Vivo"
 	]
 }

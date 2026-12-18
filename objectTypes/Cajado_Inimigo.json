@@ -45,15 +45,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -78,15 +78,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -111,15 +111,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -144,15 +144,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -177,15 +177,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -210,15 +210,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					}
 				],
 				"sid": 592592908184402,
@@ -254,15 +254,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -287,15 +287,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -320,15 +320,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -353,15 +353,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -386,15 +386,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -419,15 +419,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -452,15 +452,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					},
 					{
 						"width": 168,
@@ -485,15 +485,15 @@
 							]
 						},
 						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
 						"imagePoints": [
 							{
 								"name": "Ponto de Imagem 1",
 								"x": 0.6904761904761905,
 								"y": 0.5
 							}
-						],
-						"duration": 1,
-						"tag": ""
+						]
 					}
 				],
 				"sid": 252680051017929,

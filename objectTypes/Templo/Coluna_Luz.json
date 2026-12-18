@@ -1,0 +1,170 @@
+{
+	"name": "Coluna_Luz",
+	"plugin-id": "Sprite",
+	"sid": 559504190347857,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 565603101563454
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 220,
+						"height": 110,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6226569,
+						"collisionPoly": {
+							"points": [
+								0.048,
+								0.423,
+								0.084,
+								0.332,
+								0.375,
+								0.095,
+								0.93,
+								0.35,
+								0.957,
+								0.459,
+								0.939,
+								0.623,
+								0.411,
+								0.914,
+								0.075,
+								0.659
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 220,
+						"height": 110,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8065391,
+						"collisionPoly": {
+							"points": [
+								0.039,
+								0.495,
+								0.111,
+								0.277,
+								0.484,
+								0.077,
+								0.902,
+								0.295,
+								0.957,
+								0.441,
+								0.939,
+								0.623,
+								0.411,
+								0.914,
+								0.075,
+								0.659
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 220,
+						"height": 110,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7880405,
+						"collisionPoly": {
+							"points": [
+								0.048,
+								0.423,
+								0.093,
+								0.314,
+								0.375,
+								0.095,
+								0.902,
+								0.295,
+								0.957,
+								0.459,
+								0.939,
+								0.623,
+								0.411,
+								0.914,
+								0.075,
+								0.659
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 220,
+						"height": 110,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4271491,
+						"collisionPoly": {
+							"points": [
+								0.048,
+								0.441,
+								0.084,
+								0.332,
+								0.384,
+								0.095,
+								0.884,
+								0.277,
+								0.957,
+								0.495,
+								0.93,
+								0.641,
+								0.43,
+								0.914,
+								0.066,
+								0.623
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 261954608867854,
+				"name": "Aviso",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 12
+			}
+		],
+		"subfolders": []
+	}
+}

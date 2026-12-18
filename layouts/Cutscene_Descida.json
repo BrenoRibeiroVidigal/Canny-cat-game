@@ -4,7 +4,35 @@
 		{
 			"name": "Fundo",
 			"overriden": 0,
-			"subLayers": [],
+			"sid": 610002565150356,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0,
+				0,
+				0,
+				1
+			],
+			"isTransparent": false,
+			"sampling": "auto",
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 0,
+			"forceOwnTexture": false,
+			"renderingMode": "3d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false,
 			"instances": [
 				{
 					"type": "Descida_Camada",
@@ -37,7 +65,7 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -74,14 +102,18 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 610002565150356,
+			]
+		},
+		{
+			"name": "Meio",
+			"overriden": 0,
+			"sid": 657737739378833,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -93,12 +125,12 @@
 				1
 			],
 			"backgroundColor": [
-				0,
-				0,
-				0,
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
 				1
 			],
-			"isTransparent": false,
+			"isTransparent": true,
 			"sampling": "auto",
 			"parallaxX": 0,
 			"parallaxY": 0,
@@ -109,12 +141,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Meio",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Descida_Camada",
@@ -147,7 +174,7 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -184,157 +211,17 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 657737739378833,
-			"effectTypes": [],
-			"isInitiallyVisible": true,
-			"isInitiallyInteractive": true,
-			"isHTMLElementsLayer": false,
-			"color": [
-				1,
-				1,
-				1,
-				1
-			],
-			"backgroundColor": [
-				0.3686274509803922,
-				0.3686274509803922,
-				0.3686274509803922,
-				1
-			],
-			"isTransparent": true,
-			"sampling": "auto",
-			"parallaxX": 0,
-			"parallaxY": 0,
-			"scaleRate": 0,
-			"forceOwnTexture": false,
-			"renderingMode": "3d",
-			"drawOrder": "z-order",
-			"useRenderCells": false,
-			"blendMode": "normal",
-			"zElevation": 0,
-			"global": false
+			]
 		},
 		{
 			"name": "Chao",
 			"overriden": 0,
-			"subLayers": [],
-			"instances": [
-				{
-					"type": "Descida_Camada",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Chao",
-						"initial-frame": 0,
-						"enable-collisions": false,
-						"live-preview": false
-					},
-					"uid": 2982,
-					"sid": 763919614681825,
-					"tags": "",
-					"instanceVariables": {
-						"Fator": 1,
-						"Idx": 0
-					},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 640,
-						"y": 360,
-						"width": 1281,
-						"height": 720,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
-					"type": "Descida_Camada",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Chao",
-						"initial-frame": 0,
-						"enable-collisions": false,
-						"live-preview": false
-					},
-					"uid": 2983,
-					"sid": 561421432231734,
-					"tags": "",
-					"instanceVariables": {
-						"Fator": 1,
-						"Idx": 1
-					},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 1921,
-						"y": 360,
-						"width": 1281,
-						"height": 720,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
-					"type": "Descida_Portao",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Calmo",
-						"initial-frame": 0,
-						"enable-collisions": false,
-						"live-preview": false
-					},
-					"uid": 2986,
-					"sid": 856469372765312,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 2500,
-						"y": 594,
-						"width": 570,
-						"height": 600,
-						"originX": 0.5,
-						"originY": 1,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				}
-			],
 			"sid": 529276605548210,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
@@ -363,12 +250,150 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
+			"global": false,
+			"instances": [
+				{
+					"type": "Descida_Camada",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Chao",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 2982,
+					"sid": 763919614681825,
+					"tags": "",
+					"instanceVariables": {
+						"Fator": 1.0,
+						"Idx": 0
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 640,
+						"y": 360,
+						"width": 1281,
+						"height": 720,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1.0
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Descida_Camada",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Chao",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 2983,
+					"sid": 561421432231734,
+					"tags": "",
+					"instanceVariables": {
+						"Fator": 1.0,
+						"Idx": 1
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 1921,
+						"y": 360,
+						"width": 1281,
+						"height": 720,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1.0
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Descida_Portao",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Calmo",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 2986,
+					"sid": 856469372765312,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 2500,
+						"y": 594,
+						"width": 570,
+						"height": 600,
+						"originX": 0.5,
+						"originY": 1.0,
+						"color": [
+							1,
+							1,
+							1,
+							1.0
+						],
+						"z": 0,
+						"angle": 0
+					}
+				}
+			]
 		},
 		{
 			"name": "Gato",
 			"overriden": 0,
-			"subLayers": [],
+			"sid": 464085840462990,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
+				1
+			],
+			"isTransparent": true,
+			"sampling": "auto",
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 0,
+			"forceOwnTexture": false,
+			"renderingMode": "3d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false,
 			"instances": [
 				{
 					"type": "Descida_Sombra",
@@ -398,7 +423,7 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -432,14 +457,18 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 464085840462990,
+			]
+		},
+		{
+			"name": "Frente",
+			"overriden": 0,
+			"sid": 981376106967450,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -467,12 +496,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Frente",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Descida_Camada",
@@ -505,7 +529,7 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -542,14 +566,18 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 981376106967450,
+			]
+		},
+		{
+			"name": "UI",
+			"overriden": 0,
+			"sid": 138230538645633,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -577,12 +605,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "UI",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Tela_Preta",
@@ -612,7 +635,7 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -646,7 +669,7 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -670,7 +693,7 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1143,
+						"x": 1143.0,
 						"y": 694,
 						"width": 234,
 						"height": 51,
@@ -680,83 +703,17 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 138230538645633,
-			"effectTypes": [],
-			"isInitiallyVisible": true,
-			"isInitiallyInteractive": true,
-			"isHTMLElementsLayer": false,
-			"color": [
-				1,
-				1,
-				1,
-				1
-			],
-			"backgroundColor": [
-				0.3686274509803922,
-				0.3686274509803922,
-				0.3686274509803922,
-				1
-			],
-			"isTransparent": true,
-			"sampling": "auto",
-			"parallaxX": 0,
-			"parallaxY": 0,
-			"scaleRate": 0,
-			"forceOwnTexture": false,
-			"renderingMode": "3d",
-			"drawOrder": "z-order",
-			"useRenderCells": false,
-			"blendMode": "normal",
-			"zElevation": 0,
-			"global": false
+			]
 		},
 		{
 			"name": "Titulo",
 			"overriden": 0,
-			"subLayers": [],
-			"instances": [
-				{
-					"type": "Descida_Titulo",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": false,
-						"live-preview": false
-					},
-					"uid": 2992,
-					"sid": 987405818078746,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 640,
-						"y": 230,
-						"width": 774,
-						"height": 270,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				}
-			],
 			"sid": 480956590809729,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
@@ -785,12 +742,76 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
+			"global": false,
+			"instances": [
+				{
+					"type": "Descida_Titulo",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 2992,
+					"sid": 987405818078746,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 640,
+						"y": 230,
+						"width": 786.0,
+						"height": 270.0,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1.0
+						],
+						"z": 0,
+						"angle": 0
+					}
+				}
+			]
 		},
 		{
 			"name": "Fade",
 			"overriden": 0,
-			"subLayers": [],
+			"sid": 851893554885878,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
+				1
+			],
+			"isTransparent": true,
+			"sampling": "auto",
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 0,
+			"forceOwnTexture": false,
+			"renderingMode": "3d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false,
 			"instances": [
 				{
 					"type": "Tela_Preta",
@@ -820,42 +841,13 @@
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 851893554885878,
-			"effectTypes": [],
-			"isInitiallyVisible": true,
-			"isInitiallyInteractive": true,
-			"isHTMLElementsLayer": false,
-			"color": [
-				1,
-				1,
-				1,
-				1
-			],
-			"backgroundColor": [
-				0.3686274509803922,
-				0.3686274509803922,
-				0.3686274509803922,
-				1
-			],
-			"isTransparent": true,
-			"sampling": "auto",
-			"parallaxX": 0,
-			"parallaxY": 0,
-			"scaleRate": 0,
-			"forceOwnTexture": false,
-			"renderingMode": "3d",
-			"drawOrder": "z-order",
-			"useRenderCells": false,
-			"blendMode": "normal",
-			"zElevation": 0,
-			"global": false
+			]
 		}
 	],
 	"sid": 559735967523289,

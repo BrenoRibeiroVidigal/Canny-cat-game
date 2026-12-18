@@ -1,0 +1,31 @@
+{
+	"name": "Rotulo_Grana",
+	"plugin-id": "Spritefont2",
+	"sid": 673268838141390,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Papel",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 769612738135800
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"image": {
+		"width": 224,
+		"height": 544,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 2443966,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

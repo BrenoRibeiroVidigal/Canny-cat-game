@@ -5,6 +5,35 @@
 			"name": "Fundo",
 			"overriden": 0,
 			"subLayers": [],
+			"sid": 552268188123174,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0.02,
+				0.02,
+				0.04,
+				1
+			],
+			"isTransparent": false,
+			"sampling": "auto",
+			"parallaxX": 1,
+			"parallaxY": 1,
+			"scaleRate": 1,
+			"forceOwnTexture": false,
+			"renderingMode": "3d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false,
 			"instances": [
 				{
 					"type": "Fundo_Arena",
@@ -210,8 +239,13 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 552268188123174,
+			]
+		},
+		{
+			"name": "Camada 1",
+			"overriden": 0,
+			"subLayers": [],
+			"sid": 290089656179217,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -223,12 +257,12 @@
 				1
 			],
 			"backgroundColor": [
-				0.02,
-				0.02,
-				0.04,
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
 				1
 			],
-			"isTransparent": false,
+			"isTransparent": true,
 			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
@@ -239,12 +273,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Camada 1",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Parede_Caverna",
@@ -541,52 +570,6 @@
 					}
 				},
 				{
-					"type": "Bloqueio_Caverna",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Fechado_Raizes",
-						"initial-frame": 0,
-						"enable-collisions": true,
-						"live-preview": false
-					},
-					"uid": 4917,
-					"sid": 429036839055289,
-					"tags": "",
-					"instanceVariables": {
-						"Aberto": false,
-						"Tema": "_Raizes",
-						"Base_Y": 0
-					},
-					"behaviors": {
-						"Sólido": {
-							"properties": {
-								"enabled": true,
-								"use-instance-tags": true,
-								"tags": ""
-							}
-						}
-					},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 1119,
-						"y": 126,
-						"width": 270,
-						"height": 210,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							1
-						],
-						"z": 0,
-						"angle": 0
-					}
-				},
-				{
 					"type": "Player",
 					"properties": {
 						"initially-visible": true,
@@ -685,7 +668,7 @@
 						"y": 1154,
 						"width": 64,
 						"height": 54,
-						"originX": 0.125,
+						"originX": 0.14814814814814814,
 						"originY": 0.46296296296296297,
 						"color": [
 							1,
@@ -711,7 +694,10 @@
 					"tags": "",
 					"instanceVariables": {
 						"Bloqueado": false,
-						"Atingidos": ""
+						"Atingidos": "",
+						"Fragmento": 0,
+						"Fator": 1,
+						"Ricochetes": 0
 					},
 					"behaviors": {
 						"Projétil": {
@@ -793,13 +779,22 @@
 					"sid": 184164580018626,
 					"tags": "",
 					"instanceVariables": {
-						"Vida": 60,
+						"Vida": 150,
 						"Estado": "Patrulhando",
 						"VelocidadeBase": 60,
 						"CooldownPatrulha": 0,
 						"Atacando": false,
 						"Inimigo_TIpo": "Boss",
 						"Contagem_Ataques": 0,
+						"Acao_Atual": 0,
+						"Tempo_Ataque": 0,
+						"Angulo_Ataque": 0,
+						"Furia": false,
+						"Base_W": 0,
+						"Base_H": 0,
+						"Alvo_X": 0,
+						"Alvo_Y": 0,
+						"Ultimo_Ataque": "",
 						"Preso_X": 0,
 						"Preso_Y": 0,
 						"Preso_N": 0,
@@ -812,15 +807,11 @@
 						"Pressa_T": 0,
 						"Vida_Max": 0,
 						"Elo": 0,
-						"Acao_Atual": 0,
-						"Tempo_Ataque": 0,
-						"Angulo_Ataque": 0,
-						"Furia": false,
-						"Base_W": 0,
-						"Base_H": 0,
-						"Alvo_X": 0,
-						"Alvo_Y": 0,
-						"Ultimo_Ataque": ""
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -1009,7 +1000,7 @@
 						"width": 170,
 						"height": 210,
 						"originX": 0.5,
-						"originY": 0.85,
+						"originY": 0.8476190476190476,
 						"color": [
 							1,
 							1,
@@ -1257,7 +1248,7 @@
 						"width": 119,
 						"height": 147,
 						"originX": 0.5,
-						"originY": 0.85,
+						"originY": 0.8476190476190476,
 						"color": [
 							1,
 							1,
@@ -1627,9 +1618,103 @@
 						"z": 0,
 						"angle": 0
 					}
+				},
+				{
+					"type": "Bloqueio_Caverna",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Fechado_Celeiro",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 7846,
+					"sid": 552240072204992,
+					"tags": "",
+					"instanceVariables": {
+						"Aberto": false,
+						"Tema": "_Celeiro",
+						"Base_Y": 0
+					},
+					"behaviors": {
+						"Sólido": {
+							"properties": {
+								"enabled": true,
+								"tags": "",
+								"use-instance-tags": true
+							}
+						}
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 1120.5,
+						"y": 93,
+						"width": 129,
+						"height": 156,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "Bloqueio_Caverna",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Fechado_Celeiro_Baixo",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 7847,
+					"sid": 934717967659123,
+					"tags": "",
+					"instanceVariables": {
+						"Aberto": false,
+						"Tema": "_Celeiro_Baixo",
+						"Base_Y": 0
+					},
+					"behaviors": {
+						"Sólido": {
+							"properties": {
+								"enabled": true,
+								"tags": "",
+								"use-instance-tags": true
+							}
+						}
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 1120.5,
+						"y": 1296,
+						"width": 105,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
 				}
-			],
-			"sid": 290089656179217,
+			]
+		},
+		{
+			"name": "Altos",
+			"overriden": 0,
+			"sid": 287686654430986,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -1657,12 +1742,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Altos",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Obstaculo_Alto",
@@ -1832,8 +1912,13 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 287686654430986,
+			]
+		},
+		{
+			"name": "Frente",
+			"overriden": 0,
+			"subLayers": [],
+			"sid": 391760452188025,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -1861,12 +1946,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Frente",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Frente_Arena",
@@ -1936,8 +2016,13 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 391760452188025,
+			]
+		},
+		{
+			"name": "Escuro",
+			"overriden": 0,
+			"subLayers": [],
+			"sid": 656696529098138,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -1965,12 +2050,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Escuro",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Escuridao_Caverna",
@@ -2006,8 +2086,13 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 656696529098138,
+			]
+		},
+		{
+			"name": "Brilhos",
+			"overriden": 0,
+			"subLayers": [],
+			"sid": 579597306885095,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -2035,12 +2120,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Brilhos",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Raio_Sol",
@@ -2065,7 +2145,7 @@
 						"width": 270,
 						"height": 600,
 						"originX": 0.5,
-						"originY": 0.5,
+						"originY": 0.95,
 						"color": [
 							1,
 							1,
@@ -2099,7 +2179,7 @@
 						"width": 270,
 						"height": 600,
 						"originX": 0.5,
-						"originY": 0.5,
+						"originY": 0.95,
 						"color": [
 							1,
 							1,
@@ -2133,7 +2213,7 @@
 						"width": 270,
 						"height": 600,
 						"originX": 0.5,
-						"originY": 0.5,
+						"originY": 0.95,
 						"color": [
 							1,
 							1,
@@ -2246,8 +2326,12 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 579597306885095,
+			]
+		},
+		{
+			"name": "Cinema",
+			"overriden": 0,
+			"sid": 910743196344471,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -2266,21 +2350,16 @@
 			],
 			"isTransparent": true,
 			"sampling": "auto",
-			"parallaxX": 1,
-			"parallaxY": 1,
-			"scaleRate": 1,
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 0,
 			"forceOwnTexture": false,
 			"renderingMode": "3d",
 			"drawOrder": "z-order",
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Cinema",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Barra_Cinema",
@@ -2501,36 +2580,7 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 910743196344471,
-			"effectTypes": [],
-			"isInitiallyVisible": true,
-			"isInitiallyInteractive": true,
-			"isHTMLElementsLayer": false,
-			"color": [
-				1,
-				1,
-				1,
-				1
-			],
-			"backgroundColor": [
-				0.3686274509803922,
-				0.3686274509803922,
-				0.3686274509803922,
-				1
-			],
-			"isTransparent": true,
-			"sampling": "auto",
-			"parallaxX": 0,
-			"parallaxY": 0,
-			"scaleRate": 0,
-			"forceOwnTexture": false,
-			"renderingMode": "3d",
-			"drawOrder": "z-order",
-			"useRenderCells": false,
-			"blendMode": "normal",
-			"zElevation": 0,
-			"global": false
+			]
 		},
 		{
 			"name": "HUD",

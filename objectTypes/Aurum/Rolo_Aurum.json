@@ -1,0 +1,204 @@
+{
+	"name": "Rolo_Aurum",
+	"plugin-id": "Sprite",
+	"sid": 767830388302207,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Papel",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 285410621467801
+		},
+		{
+			"name": "Simb",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 594715497641632
+		},
+		{
+			"name": "Parado",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 629333991152146
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 96,
+						"height": 114,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 5452605,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 96,
+						"height": 114,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 4863910,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 96,
+						"height": 114,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 3454094,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 96,
+						"height": 114,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 7715497,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 96,
+						"height": 114,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 1550663,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 96,
+						"height": 114,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 9293925,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					}
+				],
+				"sid": 957198309758879,
+				"name": "Simbolos",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

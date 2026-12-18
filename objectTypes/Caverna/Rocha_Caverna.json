@@ -764,6 +764,196 @@
 						"useCollisionPoly": true,
 						"duration": 1,
 						"tag": "altar_abismo"
+					},
+					{
+						"width": 120,
+						"height": 78,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4529381,
+						"collisionPoly": {
+							"points": [
+								0.06,
+								0.62,
+								0.28,
+								0.2,
+								0.72,
+								0.2,
+								0.94,
+								0.62,
+								0.9,
+								0.94,
+								0.1,
+								0.94
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "moedas_grande"
+					},
+					{
+						"width": 78,
+						"height": 51,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4589772,
+						"collisionPoly": {
+							"points": [
+								0.06,
+								0.62,
+								0.28,
+								0.2,
+								0.72,
+								0.2,
+								0.94,
+								0.62,
+								0.9,
+								0.94,
+								0.1,
+								0.94
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "moedas_pequena"
+					},
+					{
+						"width": 138,
+						"height": 66,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7786847,
+						"collisionPoly": {
+							"points": [
+								0.04,
+								0.1,
+								0.96,
+								0.1,
+								0.96,
+								0.9,
+								0.04,
+								0.9
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "banco"
+					},
+					{
+						"width": 108,
+						"height": 90,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6659535,
+						"collisionPoly": {
+							"points": [
+								0.1,
+								0.35,
+								0.9,
+								0.35,
+								0.9,
+								0.95,
+								0.1,
+								0.95
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "tigela"
+					},
+					{
+						"width": 90,
+						"height": 72,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9459741,
+						"collisionPoly": {
+							"points": [
+								0.08,
+								0.2,
+								0.92,
+								0.2,
+								0.92,
+								0.92,
+								0.08,
+								0.92
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "bau"
+					},
+					{
+						"width": 96,
+						"height": 72,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6397430,
+						"collisionPoly": {
+							"points": [
+								0.1,
+								0.2,
+								0.9,
+								0.2,
+								0.9,
+								0.92,
+								0.1,
+								0.92
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "bigorna"
+					},
+					{
+						"width": 78,
+						"height": 54,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1220710,
+						"collisionPoly": {
+							"points": [
+								0.04,
+								0.12,
+								0.62,
+								0.12,
+								0.62,
+								0.92,
+								0.04,
+								0.92
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "bola_ferro"
 					}
 				],
 				"sid": 631461256483485,

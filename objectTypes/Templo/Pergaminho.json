@@ -1,0 +1,244 @@
+{
+	"name": "Pergaminho",
+	"plugin-id": "Sprite",
+	"sid": 108802515329558,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Dono",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 996890593054351
+		}
+	],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Bullet",
+			"name": "Projétil",
+			"sid": 847649381194285
+		}
+	],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 96,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5062853,
+						"collisionPoly": {
+							"points": [
+								0.76,
+								0.5,
+								0.684,
+								0.684,
+								0.5,
+								0.76,
+								0.316,
+								0.684,
+								0.24,
+								0.5,
+								0.316,
+								0.316,
+								0.5,
+								0.24,
+								0.684,
+								0.316
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5273514,
+						"collisionPoly": {
+							"points": [
+								0.76,
+								0.5,
+								0.684,
+								0.684,
+								0.5,
+								0.76,
+								0.316,
+								0.684,
+								0.24,
+								0.5,
+								0.316,
+								0.316,
+								0.5,
+								0.24,
+								0.684,
+								0.316
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1969047,
+						"collisionPoly": {
+							"points": [
+								0.76,
+								0.5,
+								0.684,
+								0.684,
+								0.5,
+								0.76,
+								0.316,
+								0.684,
+								0.24,
+								0.5,
+								0.316,
+								0.316,
+								0.5,
+								0.24,
+								0.684,
+								0.316
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5309352,
+						"collisionPoly": {
+							"points": [
+								0.76,
+								0.5,
+								0.684,
+								0.684,
+								0.5,
+								0.76,
+								0.316,
+								0.684,
+								0.24,
+								0.5,
+								0.316,
+								0.316,
+								0.5,
+								0.24,
+								0.684,
+								0.316
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 8011976,
+						"collisionPoly": {
+							"points": [
+								0.76,
+								0.5,
+								0.684,
+								0.684,
+								0.5,
+								0.76,
+								0.316,
+								0.684,
+								0.24,
+								0.5,
+								0.316,
+								0.316,
+								0.5,
+								0.24,
+								0.684,
+								0.316
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 96,
+						"height": 96,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7849818,
+						"collisionPoly": {
+							"points": [
+								0.76,
+								0.5,
+								0.684,
+								0.684,
+								0.5,
+								0.76,
+								0.316,
+								0.684,
+								0.24,
+								0.5,
+								0.316,
+								0.316,
+								0.5,
+								0.24,
+								0.684,
+								0.316
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 578105598248424,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 14
+			}
+		],
+		"subfolders": []
+	}
+}

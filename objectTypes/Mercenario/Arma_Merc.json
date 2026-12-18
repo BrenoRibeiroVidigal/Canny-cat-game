@@ -1,0 +1,309 @@
+{
+	"name": "Arma_Merc",
+	"plugin-id": "Sprite",
+	"sid": 662889883097260,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 125,
+						"height": 66,
+						"originX": 0.22,
+						"originY": 0.68,
+						"imageSpriteId": 3149499,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"imagePoints": [
+							{
+								"name": "Cano",
+								"x": 0.99,
+								"y": 0.2
+							},
+							{
+								"name": "Ejeta",
+								"x": 0.55,
+								"y": 0.12
+							}
+						]
+					}
+				],
+				"sid": 924017972385239,
+				"name": "Deagle",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 211,
+						"height": 112,
+						"originX": 0.56,
+						"originY": 0.45,
+						"imageSpriteId": 8701823,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"imagePoints": [
+							{
+								"name": "Cano",
+								"x": 0.99,
+								"y": 0.19
+							},
+							{
+								"name": "Ejeta",
+								"x": 0.62,
+								"y": 0.15
+							}
+						]
+					}
+				],
+				"sid": 670891299817103,
+				"name": "MP9",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 298,
+						"height": 56,
+						"originX": 0.3,
+						"originY": 0.66,
+						"imageSpriteId": 2588534,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"imagePoints": [
+							{
+								"name": "Cano",
+								"x": 0.995,
+								"y": 0.3
+							},
+							{
+								"name": "Ejeta",
+								"x": 0.48,
+								"y": 0.32
+							}
+						]
+					}
+				],
+				"sid": 938741854129303,
+				"name": "Escopeta",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 336,
+						"height": 80,
+						"originX": 0.38,
+						"originY": 0.62,
+						"imageSpriteId": 5975541,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"imagePoints": [
+							{
+								"name": "Cano",
+								"x": 0.99,
+								"y": 0.2
+							},
+							{
+								"name": "Ejeta",
+								"x": 0.52,
+								"y": 0.3
+							}
+						]
+					}
+				],
+				"sid": 569441144527612,
+				"name": "Negev",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 400,
+						"height": 75,
+						"originX": 0.31,
+						"originY": 0.66,
+						"imageSpriteId": 9157506,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"imagePoints": [
+							{
+								"name": "Cano",
+								"x": 0.995,
+								"y": 0.4
+							},
+							{
+								"name": "Ejeta",
+								"x": 0.36,
+								"y": 0.42
+							}
+						]
+					}
+				],
+				"sid": 599043191694800,
+				"name": "AWP",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 154,
+						"height": 35,
+						"originX": 0.2,
+						"originY": 0.5,
+						"imageSpriteId": 9485381,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						},
+						"imagePoints": [
+							{
+								"name": "Cano",
+								"x": 0.97,
+								"y": 0.7
+							},
+							{
+								"name": "Ejeta",
+								"x": 0.5,
+								"y": 0.5
+							}
+						]
+					}
+				],
+				"sid": 785022387310514,
+				"name": "Faca",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

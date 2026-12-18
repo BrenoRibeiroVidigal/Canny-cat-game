@@ -19,7 +19,8 @@
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
-			"sid": 512290560556006
+			"sid": 512290560556006,
+			"actions": []
 		},
 		{
 			"eventType": "variable",
@@ -29,7 +30,8 @@
 			"comment": "",
 			"isStatic": false,
 			"isConstant": false,
-			"sid": 761287901377254
+			"sid": 761287901377254,
+			"actions": []
 		},
 		{
 			"eventType": "block",
@@ -119,7 +121,8 @@
 			"children": [
 				{
 					"eventType": "comment",
-					"text": "Se pressionar o botão para baixo e se a variavel opcaoSelecionada for menor que 3, ele adiciona 1 para a variavel"
+					"text": "Se pressionar o botão para baixo e se a variavel opcaoSelecionada for menor que 3, ele adiciona 1 para a variavel",
+					"actions": []
 				},
 				{
 					"eventType": "block",
@@ -177,7 +180,8 @@
 				},
 				{
 					"eventType": "comment",
-					"text": "Se pressionar para cima, ele subtrai da variavel"
+					"text": "Se pressionar para cima, ele subtrai da variavel",
+					"actions": []
 				},
 				{
 					"eventType": "block",
@@ -551,7 +555,8 @@
 				},
 				{
 					"eventType": "comment",
-					"text": "Compara se a variavel da opção é igual a variavel que a do botao de selecionar"
+					"text": "Compara se a variavel da opção é igual a variavel que a do botao de selecionar",
+					"actions": []
 				},
 				{
 					"eventType": "block",
@@ -685,7 +690,8 @@
 					]
 				}
 			],
-			"sid": 952206020828135
+			"sid": 952206020828135,
+			"actions": []
 		},
 		{
 			"eventType": "group",
@@ -696,7 +702,8 @@
 			"children": [
 				{
 					"eventType": "comment",
-					"text": "Menu: fundo preto com olhos vermelhos (Menu_Olhos) que piscam sozinhos (T = tempo até a próxima piscada; 'Some' fecha por mais tempo). O Canny Cat respira e, a cada 4-8 s (MenuSuorT), sua de nervoso (Menu_Suor) e treme um pouco (MenuNervoso). O brilho do cristal do cajado pulsa. Os botões (Menu_Placa) acendem com a opção selecionada e também funcionam com o mouse."
+					"text": "Menu: fundo preto com olhos vermelhos (Menu_Olhos) que piscam sozinhos (T = tempo até a próxima piscada; 'Some' fecha por mais tempo). O Canny Cat respira e, a cada 4-8 s (MenuSuorT), sua de nervoso (Menu_Suor) e treme um pouco (MenuNervoso). O brilho do cristal do cajado pulsa. Os botões (Menu_Placa) acendem com a opção selecionada e também funcionam com o mouse.",
+					"actions": []
 				},
 				{
 					"eventType": "block",
@@ -1408,11 +1415,14 @@
 					]
 				}
 			],
-			"sid": 450029475927267
+			"sid": 450029475927267,
+			"actions": []
 		},
 		{
 			"eventType": "comment",
-			"text": "Atalho de desenvolvimento: T no menu abre a Sala_Teste_Inimigos."
+			"sid": 923019501507443,
+			"text": "Atalho de desenvolvimento: T no menu abre a Sala_Teste_Inimigos.",
+			"actions": []
 		},
 		{
 			"eventType": "block",
@@ -1452,9 +1462,12 @@
 			"title": "Opcoes",
 			"description": "",
 			"isActiveOnStart": true,
+			"sid": 155597305436060,
+			"actions": [],
 			"children": [
 				{
 					"eventType": "comment",
+					"sid": 639073627649256,
 					"text": "MENU DE OPÇÕES: volume geral, música e efeitos (0 a 100%), tremor da tela, números de dano e cinemáticas. Os valores ficam no objeto global Opcoes_Dados (Geral/Musica/Efeitos em %, SemTremor/SemDano/SemCine = 1 quando desligado; dBM e dBE = quanto somar no volume das músicas e dos efeitos, já com o volume geral) e são guardados no Local Storage (Armazenamento, chave canny_opcoes). Abrir = Opcoes_Dados.Aberto = 1; o painel é montado na camada Opcoes e desmontado quando Aberto volta a 0. Setas/WASD escolhem e ajustam, Enter/Espaço liga e desliga, Esc fecha; com o mouse, passar por cima seleciona, clique liga/desliga e clique no medidor escolhe o volume."
 				},
 				{
@@ -1896,6 +1909,7 @@
 				},
 				{
 					"eventType": "comment",
+					"sid": 773078310890711,
 					"text": "Abre: monta o véu, o painel, os 7 rótulos e os 6 valores. Fecha: desmonta e guarda as opções."
 				},
 				{
@@ -2230,6 +2244,7 @@
 				},
 				{
 					"eventType": "comment",
+					"sid": 679479353379439,
 					"text": "Teclado: cima/baixo (ou W/S) escolhem a linha, esquerda/direita (ou A/D) mudam o valor, Enter/Espaço liga e desliga (ou volta), Esc fecha."
 				},
 				{
@@ -4355,6 +4370,7 @@
 				},
 				{
 					"eventType": "comment",
+					"sid": 267512622524595,
 					"text": "Mouse: passar por cima seleciona; clique no rótulo liga/desliga (ou volta); clique no medidor escolhe o volume pelo gomo clicado."
 				},
 				{
@@ -5093,8 +5109,7 @@
 						}
 					]
 				}
-			],
-			"sid": 155597305436060
+			]
 		}
 	],
 	"sid": 983279357845693

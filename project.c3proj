@@ -1,7 +1,7 @@
 {
 	"projectFormatVersion": 1,
 	"savedWithRelease": 50603,
-	"name": "teste animacao",
+	"name": "Canny Cat Game",
 	"runtime": "c3",
 	"useWorker": "no",
 	"bundleAddons": false,
@@ -24,13 +24,6 @@
 			"type": "plugin",
 			"id": "Keyboard",
 			"name": "Teclado",
-			"author": "Scirra",
-			"bundled": false
-		},
-		{
-			"type": "plugin",
-			"id": "LocalStorage",
-			"name": "Armazenamento local",
 			"author": "Scirra",
 			"bundled": false
 		},
@@ -187,6 +180,13 @@
 			"name": "Cartum",
 			"author": "Scirra",
 			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "LocalStorage",
+			"name": "Armazenamento local",
+			"author": "Scirra",
+			"bundled": false
 		}
 	],
 	"uniqueId": "sd7nwzfgkab",
@@ -210,8 +210,6 @@
 			"Moeda",
 			"Texto_Moedas",
 			"Explosao_Efeito",
-			"Game_Over_Texto",
-			"Serginho_Over",
 			"Mosaico",
 			"Npc_mercador",
 			"Botao_Aviso_NPC",
@@ -272,7 +270,8 @@
 			"Impacto_Inimigo",
 			"Texto_Teste",
 			"Raiz_Prisao",
-			"Armazenamento"
+			"Armazenamento",
+			"Decoracao_Vila"
 		],
 		"subfolders": [
 			{
@@ -304,8 +303,6 @@
 					"Botao_DavyJones",
 					"Botao_Opcoes",
 					"Botao_Voltar",
-					"HUD_Status",
-					"Texto_Status",
 					"Musica_Disco",
 					"Musica_Painel",
 					"Musica_Rotulo",
@@ -315,7 +312,8 @@
 					"Boss_Barra_Topo",
 					"Boss_Barra_Vida",
 					"Boss_Barra_Lasca",
-					"HUD_Meio_Coracao"
+					"HUD_Meio_Coracao",
+					"HUD_Vida_Vazia"
 				],
 				"subfolders": [],
 				"name": "HUD"
@@ -432,7 +430,24 @@
 					"Item_Sino_Sagrado",
 					"Item_Chifre_Partido",
 					"Item_Moeda_Maldita",
-					"Item_Garra_Sombria"
+					"Item_Garra_Sombria",
+					"Item_Terco_Bento",
+					"Item_Alma_Amiga",
+					"Item_Vitral_Partido",
+					"Item_Selo_Luz",
+					"Item_Espelho_Prata",
+					"Item_Lanterna_Benta",
+					"Item_Fe_Inabalavel",
+					"Item_Brasa_Infernal",
+					"Item_Cofrinho",
+					"Item_Carvao_Vivo",
+					"Item_Enxofre",
+					"Item_Dente_Ouro",
+					"Item_Elo_Penhor",
+					"Item_Pacto_Ira",
+					"Alma_Amiga",
+					"Alma_Luz",
+					"Selo_Marca"
 				],
 				"subfolders": [],
 				"name": "Itens"
@@ -653,7 +668,10 @@
 					"Tentaculo_Abismo",
 					"Fio_Corrupcao",
 					"Icone_Elo",
-					"Sonda_Laser"
+					"Sonda_Laser",
+					"Gato_Fenda",
+					"Raio_Fenda",
+					"Verme_Abismo"
 				],
 				"subfolders": [],
 				"name": "Abismo"
@@ -688,6 +706,187 @@
 				],
 				"subfolders": [],
 				"name": "Cassino"
+			},
+			{
+				"items": [
+					"Arma_Merc",
+					"Granada_Merc",
+					"C4_Merc",
+					"Roda_Merc",
+					"Icone_Merc",
+					"Painel_Merc",
+					"Bala_Merc",
+					"Clarao_Cano",
+					"Capsula_Merc",
+					"Faisca_Merc",
+					"Mira_Merc",
+					"Ponto_Mira",
+					"Alvo_Merc",
+					"Fogo_Merc",
+					"Fumaca_Merc",
+					"Estouro_Flash",
+					"Luz_C4",
+					"Barra_Defuse",
+					"Zona_C4",
+					"Faixa_Merc",
+					"Rastro_Faca",
+					"Colete_Merc",
+					"Flash_Merc",
+					"Rotulo_Merc",
+					"Rotulo_Grana",
+					"Aviso_Merc",
+					"Perda_Merc",
+					"Brilho_Merc"
+				],
+				"subfolders": [],
+				"name": "Mercenario"
+			},
+			{
+				"items": [
+					"Lava_Templo",
+					"Vela_Templo",
+					"Fundo_Templo_Entrada",
+					"Frente_Templo_Entrada",
+					"Fundo_Templo_Oferendas",
+					"Frente_Templo_Oferendas",
+					"Fundo_Templo_Sinos",
+					"Frente_Templo_Sinos",
+					"Fundo_Templo_Fornalha",
+					"Frente_Templo_Fornalha",
+					"Fundo_Templo_Capela",
+					"Frente_Templo_Capela",
+					"Fundo_Templo_Cofre",
+					"Frente_Templo_Cofre",
+					"Fundo_Templo_Penitentes",
+					"Frente_Templo_Penitentes",
+					"Gato_Penitente",
+					"Coletor_Dizimo",
+					"Gato_Sineiro",
+					"Oferenda_Viva",
+					"Gato_Contratante",
+					"Vela_Amaldicoada",
+					"Bola_Penitente",
+					"Corrente_Penitente",
+					"Bola_Solta",
+					"Altar_Dizimo",
+					"Onda_Sino",
+					"Icone_Sino",
+					"Pergaminho",
+					"Selo_Contrato",
+					"Chama_Vela",
+					"Fogo_Vela",
+					"Gato_Pregador",
+					"Coluna_Luz",
+					"Pilar_Luz",
+					"Relicario_Vivo"
+				],
+				"subfolders": [],
+				"name": "Templo"
+			},
+			{
+				"items": [
+					"Fundo_Templo_Aurum",
+					"Frente_Templo_Aurum",
+					"Sino_Aurum",
+					"Anel_Aurum",
+					"Moeda_Aurum",
+					"Alvo_Aurum",
+					"Incensario_Aurum",
+					"Corrente_Aurum",
+					"Ponto_Aviso",
+					"Rolo_Aurum",
+					"Vela_Juizo",
+					"Contrato_Aurum",
+					"Racha_Aurum",
+					"Feixe_Aurum",
+					"Escuro_Aurum",
+					"Esfera_Aurum",
+					"Sombra_Abrigo",
+					"Lava_Aurum",
+					"Sombra_Aurum",
+					"Faixa_Aurum",
+					"Fala_Mercador",
+					"Preto_Aurum"
+				],
+				"subfolders": [],
+				"name": "Aurum"
+			},
+			{
+				"items": [
+					"Perigo_MC",
+					"Banca_MC",
+					"Balanca_MC",
+					"Placa_MC",
+					"Fala_MC",
+					"Faixa_MC",
+					"Carimbo_MC",
+					"Rotulo_MC",
+					"Fundo_MC",
+					"Escudo_MC",
+					"Anel_Mira_MC",
+					"Preto_MC",
+					"Sepia_MC",
+					"Cinza_MC",
+					"Branco_MC",
+					"Tinta_MC",
+					"Sigilo_MC",
+					"Jaula_MC",
+					"Chama_MC"
+				],
+				"subfolders": [],
+				"name": "Mercador"
+			},
+			{
+				"items": [
+					"Efeito_Cura",
+					"Bau",
+					"Ponto_Bau"
+				],
+				"subfolders": [],
+				"name": "Vida_e_Bau"
+			},
+			{
+				"items": [
+					"Menu_Tab_Escuro",
+					"Menu_Tab_Fundo",
+					"Icone_Item",
+					"Moldura_Item",
+					"Cartao_Menu",
+					"Texto_Menu",
+					"Texto_Menu_Centro"
+				],
+				"subfolders": [],
+				"name": "Menu_TAB"
+			},
+			{
+				"items": [
+					"Opcao_Ok",
+					"Veu_Noite",
+					"Luz_Noite"
+				],
+				"subfolders": [],
+				"name": "Vila_Noite"
+			},
+			{
+				"items": [
+					"GO_Fundo",
+					"GO_Nevoa",
+					"GO_Logo",
+					"GO_Cartaz",
+					"GO_Tinta",
+					"GO_Coracao",
+					"GO_Cristal"
+				],
+				"subfolders": [],
+				"name": "Game_Over"
+			},
+			{
+				"items": [
+					"Intro_Logo",
+					"Intro_PEGI"
+				],
+				"subfolders": [],
+				"name": "Intro_Creditos"
 			}
 		]
 	},
@@ -711,6 +910,9 @@
 			"Sala_Boss_Floresta",
 			"Sala_Boss_Galpao",
 			"Sala_Boss_Cassino",
+			"Sala_Boss_Mercenario",
+			"Sala_Boss_Aurum",
+			"Sala_Boss_Mercador",
 			"Sala_Inicial",
 			"Game_Over",
 			"Sala_Caverna",
@@ -740,7 +942,15 @@
 			"Sala_Abismo_Raizes",
 			"Sala_Abismo_Templo",
 			"Sala_Abismo_Lago",
-			"Sala_Abismo_Ninho"
+			"Sala_Abismo_Ninho",
+			"Sala_Templo_Entrada",
+			"Sala_Templo_Oferendas",
+			"Sala_Templo_Sinos",
+			"Sala_Templo_Fornalha",
+			"Sala_Templo_Capela",
+			"Sala_Templo_Cofre",
+			"Sala_Templo_Penitentes",
+			"Intro_Creditos"
 		],
 		"subfolders": []
 	},
@@ -750,7 +960,11 @@
 			"Menu",
 			"Game_Over",
 			"Cutscene_Descida",
-			"Cutscene_Abertura"
+			"Cutscene_Abertura",
+			"Logica_Inimigos",
+			"Logica_Sistemas",
+			"Logica_Base",
+			"Intro_Creditos"
 		],
 		"subfolders": []
 	},
@@ -957,6 +1171,14 @@
 					"name": "Musica_Vila.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 811365729573196,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Musica_Vila_Noite.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 125890660692880,
 					"file-info": {
 						"purpose": "none"
 					}
@@ -1968,6 +2190,686 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "Sfx_Merc_AWP.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 173479742880254,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Bip.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 865289428316097,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_C4.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 957063013294696,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Colete.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 502416465977398,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Compra.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 639043382130448,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Deagle.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 299324916654507,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Desarma.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 277358839335591,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Escopeta.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 562248789812358,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Faca.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 827826072326565,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Flash.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 386757063054776,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Grana.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 759862064593301,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_HE.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 295719105213468,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_MP9.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 634198745763977,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Menu.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 756054263279603,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Mira.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 401595833764121,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Molotov.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 481915541175580,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Navega.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 643857305163643,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Negev.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 323969216500195,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Passo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 881164474888496,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Pino.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 883177048376886,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Planta.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 744534509722488,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Quica.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 220622529743865,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Recarga.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 215325240067499,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Ricochete.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 188476467889021,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Rush.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 610700888201807,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Saca.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 807635077388444,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Smoke.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 435815259321258,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Merc_Vazio.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 414545438867110,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Merc_Intro.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 934140499473835,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Merc_Loop.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 982971186179524,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Merc_Fase2.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 661347742639106,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Musica_Templo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 702067108926294,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Sineiro_Badalada.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 784929379486294,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Penitente_Giro.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 256976760044954,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Penitente_Bola.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 326677385190884,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Penitente_Solta.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 691219986493315,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Coletor_Rouba.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 916901550621698,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Coletor_Deposita.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 545997960852276,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Coletor_Devolve.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 360328637177230,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Oferenda_Acorda.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 865154917963231,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Oferenda_Pulo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 655073767511924,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Contrato_Lanca.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 203643259590867,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Contrato_Assina.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 844079748799422,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Contrato_Cobra.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 450486581779128,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Vela_Apaga.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 612142749943954,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Vela_Acende.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 449334942298109,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Vela_Bloqueio.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 146014758713800,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Badalada.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 258877289216190,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Racha.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 435248185011256,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Feixe.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 192561522939761,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Esfera.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 178455927738284,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Explosao.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 718538161684961,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Vitoria.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 439345519839629,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_Aurum_Mercador.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 868975660257554,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Aurum_Intro.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 578020334268372,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Aurum_Loop.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 989972700811749,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Aurum_Fase2.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 161692007139957,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_Aurum_Fase3.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 253972216387939,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_Intro.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 390926775819269,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_BuildA.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 903706468653642,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_DropA.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 963195584909239,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_Break.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 838236219310765,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_BuildB.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 329913753100883,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_DropB.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 684622599016347,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_Ponte.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 441005369925901,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_DropC.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 941487780369997,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_BuildF.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 478727700931669,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Boss_MC_DropF.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 325895464741316,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_KaChing.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 381373076806222,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Shhh.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 406923201755114,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Martelo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 482440920196856,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Vendido.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 456880142606238,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Carimbo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 577844255029791,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Porta.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 669455769264022,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Carrinho.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 507868648960085,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Impressora.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 137305446315197,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Copiadora.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 988898186408427,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Laser.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 410555157787108,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Drone.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 554204856551239,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Assobio.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 211124051985724,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Estrela.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 152864757147813,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Oferta.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 908330497012233,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Escudo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 229504025234110,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Final.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 823540138475241,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Sfx_MC_Portal.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 838873904650283,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []
@@ -2062,6 +2964,54 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "mercador_final_luz.webm",
+					"type": "video/webm",
+					"sid": 506915312609191,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "mercador_final_luz.mp4",
+					"type": "video/mp4",
+					"sid": 648779194461963,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "mercador_final_troco.webm",
+					"type": "video/webm",
+					"sid": 796433193607512,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "mercador_final_troco.mp4",
+					"type": "video/mp4",
+					"sid": 713303567792043,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "mercador_final_pacto.webm",
+					"type": "video/webm",
+					"sid": 631731593907498,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "mercador_final_pacto.mp4",
+					"type": "video/mp4",
+					"sid": 248116840845441,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []
@@ -2146,5 +3096,5 @@
 	},
 	"viewportWidth": 1280,
 	"viewportHeight": 720,
-	"firstLayout": null
+	"firstLayout": "Intro_Creditos"
 }

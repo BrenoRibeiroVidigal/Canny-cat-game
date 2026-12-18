@@ -431,6 +431,83 @@
 				"repeatCount": 1,
 				"repeatTo": 0,
 				"speed": 12
+			},
+			{
+				"frames": [
+					{
+						"width": 44,
+						"height": 44,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 1659153,
+						"collisionPoly": {
+							"points": [
+								0.239,
+								0.42,
+								0.33,
+								0.284,
+								0.42,
+								0.239,
+								0.648,
+								0.284,
+								0.739,
+								0.375,
+								0.693,
+								0.693,
+								0.375,
+								0.739,
+								0.284,
+								0.648
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 44,
+						"height": 44,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 9385964,
+						"collisionPoly": {
+							"points": [
+								0.466,
+								0.239,
+								0.557,
+								0.239,
+								0.648,
+								0.42,
+								0.602,
+								0.693,
+								0.511,
+								0.784,
+								0.42,
+								0.739,
+								0.375,
+								0.602
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 168735760109841,
+				"name": "Reliquia",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 10
 			}
 		],
 		"subfolders": []

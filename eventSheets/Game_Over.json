@@ -2,6 +2,70 @@
 	"name": "Game_Over",
 	"events": [
 		{
+			"eventType": "comment",
+			"text": "TELA DE GAME OVER: toda a animação segue o relógio GO_T (segundos desde que a tela abriu). 0 a 0,4 s: a tela clareia e os olhos vermelhos (Menu_Olhos) acendem um a um da esquerda para a direita. 0,65 s: GAME cai. 1,0 s: OVER bate e treme (respeita Opcoes_Dados.SemTremor) e o sangue fica pingando. 1,4 s: a frase é escrita letra por letra. 1,5 s: o cartaz PROCURA-SE cai e balança preso no alfinete. 1,9 s: o coração bate, racha e fica partido (GO_Coracao) e as placas entram. 2,4 s em diante: os dados da run são carimbados no cartaz (GO_Tinta: Passo 0 = andar, 1 = itens, 2 = moedas, 3 = karma, 4 = recompensa, 5 = olhos vermelhos da foto). GO_Tinta segue o balanço do cartaz pelo deslocamento DX/DY a partir do alfinete. GO_Marco = quantas batidas de som já tocaram; GO_Passo = quantos carimbos já saíram; GO_Saida = opção escolhida (0 nenhuma, 1 tentar de novo, 2 menu); GO_SaidaT = tempo do escurecer. Os botões só respondem depois de 2 s: evita escolher sem querer logo depois de morrer e dá tempo de a música das salas recomeçar do zero."
+		},
+		{
+			"eventType": "variable",
+			"name": "GO_SaidaT",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 311880598172720
+		},
+		{
+			"eventType": "variable",
+			"name": "GO_Saida",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 594697444569484
+		},
+		{
+			"eventType": "variable",
+			"name": "GO_SelAnt",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 212864727744077
+		},
+		{
+			"eventType": "variable",
+			"name": "GO_Passo",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 502280591006780
+		},
+		{
+			"eventType": "variable",
+			"name": "GO_Marco",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 821116231702066
+		},
+		{
+			"eventType": "variable",
+			"name": "GO_T",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 541859329132671
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -56,6 +120,77 @@
 						"stereo-pan": "0",
 						"tag-optional": "\"sfx\""
 					}
+				},
+				{
+					"id": "set-time-scale",
+					"objectClass": "System",
+					"sid": 805395744517229,
+					"parameters": {
+						"time-scale": "1"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 679845286076451,
+					"parameters": {
+						"variable": "GO_T",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 364856821789367,
+					"parameters": {
+						"variable": "GO_Marco",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 402019914528920,
+					"parameters": {
+						"variable": "GO_Passo",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 233025108376798,
+					"parameters": {
+						"variable": "GO_SelAnt",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 500666361786356,
+					"parameters": {
+						"variable": "GO_Saida",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 929356448474987,
+					"parameters": {
+						"variable": "GO_SaidaT",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-layer-opacity",
+					"objectClass": "System",
+					"sid": 466187292259758,
+					"parameters": {
+						"layer": "\"Fade\"",
+						"opacity": "100"
+					}
 				}
 			],
 			"sid": 414543005337128
@@ -66,29 +201,1223 @@
 				{
 					"id": "on-start-of-layout",
 					"objectClass": "System",
-					"sid": 444542633019850
+					"sid": 137693574209418
+				}
+			],
+			"actions": [],
+			"sid": 686219493699017,
+			"children": [
+				{
+					"eventType": "comment",
+					"text": "Dados da run no cartaz: andar (quadro 0 a 2), dígitos dos itens e das moedas (Casa = 0 unidade, 1 dezena, 2 centena; Valor = 0 esconde o zero à esquerda) e karma (anjo, neutro, demônio)."
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "GO_Tinta",
+							"sid": 638440028051698,
+							"parameters": {
+								"instance-variable": "Passo",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation-frame",
+							"objectClass": "GO_Tinta",
+							"sid": 348434193007246,
+							"parameters": {
+								"frame-number": "clamp(Opcoes_Dados.Andar, 1, 3) - 1"
+							}
+						}
+					],
+					"sid": 849310649545547
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "GO_Tinta",
+							"sid": 633430151162510,
+							"parameters": {
+								"instance-variable": "Passo",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation-frame",
+							"objectClass": "GO_Tinta",
+							"sid": 157874267604855,
+							"parameters": {
+								"frame-number": "floor(clamp(Itens_N, 0, 99) / 10 ^ Self.Casa) % 10"
+							}
+						},
+						{
+							"id": "set-instvar-value",
+							"objectClass": "GO_Tinta",
+							"sid": 444028822326723,
+							"parameters": {
+								"instance-variable": "Valor",
+								"value": "(Self.Casa = 0) ? 1 : ((Itens_N >= 10 ^ Self.Casa) ? 1 : 0)"
+							}
+						}
+					],
+					"sid": 331304952734490
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "GO_Tinta",
+							"sid": 922340292597196,
+							"parameters": {
+								"instance-variable": "Passo",
+								"comparison": 0,
+								"value": "2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation-frame",
+							"objectClass": "GO_Tinta",
+							"sid": 753570526281827,
+							"parameters": {
+								"frame-number": "floor(clamp(Contagem_Moeda, 0, 999) / 10 ^ Self.Casa) % 10"
+							}
+						},
+						{
+							"id": "set-instvar-value",
+							"objectClass": "GO_Tinta",
+							"sid": 493561802719317,
+							"parameters": {
+								"instance-variable": "Valor",
+								"value": "(Self.Casa = 0) ? 1 : ((Contagem_Moeda >= 10 ^ Self.Casa) ? 1 : 0)"
+							}
+						}
+					],
+					"sid": 423466043999752
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "GO_Tinta",
+							"sid": 198939274392002,
+							"parameters": {
+								"instance-variable": "Passo",
+								"comparison": 0,
+								"value": "3"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation-frame",
+							"objectClass": "GO_Tinta",
+							"sid": 551483576773000,
+							"parameters": {
+								"frame-number": "(Karma < 0) ? 0 : ((Karma > 0) ? 2 : 1)"
+							}
+						}
+					],
+					"sid": 478934138836177
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 961651464333323
 				}
 			],
 			"actions": [
 				{
-					"id": "wait",
+					"id": "add-to-eventvar",
 					"objectClass": "System",
-					"sid": 488358399913397,
+					"sid": 764656809883465,
 					"parameters": {
-						"seconds": "5",
-						"use-timescale": true
+						"variable": "GO_T",
+						"value": "dt"
 					}
 				},
 				{
-					"id": "go-to-layout",
+					"id": "set-layer-opacity",
 					"objectClass": "System",
-					"sid": 297610644769656,
+					"sid": 200454697834544,
 					"parameters": {
-						"layout": "Menu"
+						"layer": "\"Fade\"",
+						"opacity": "(GO_Saida > 0) ? (clamp(GO_SaidaT / 0.5, 0, 1) * 100) : max(0, 100 - GO_T / 0.4 * 100)"
+					}
+				},
+				{
+					"id": "subtract-from-instvar",
+					"objectClass": "Menu_Olhos",
+					"sid": 365657013124073,
+					"parameters": {
+						"instance-variable": "T",
+						"value": "dt"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "Menu_Olhos",
+					"sid": 339933504946893,
+					"parameters": {
+						"opacity": "clamp((GO_T - 0.3 - Self.X / 1280 * 1.5) * 250, 0, 100)"
+					}
+				},
+				{
+					"id": "set-size",
+					"objectClass": "Menu_Brilho",
+					"sid": 701115530673071,
+					"parameters": {
+						"width": "Self.BaseW * (1 + 0.12 * sin(GO_T * 150))",
+						"height": "Self.BaseW * (1 + 0.12 * sin(GO_T * 150))"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "GO_Nevoa",
+					"sid": 419174378531051,
+					"parameters": {
+						"x": "640 + sin(GO_T * 20) * 120",
+						"y": "620 + sin(GO_T * 35) * 6"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "GO_Nevoa",
+					"sid": 679978343830866,
+					"parameters": {
+						"opacity": "82 + 18 * sin(GO_T * 60)"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "GO_Cartaz",
+					"sid": 372176514491345,
+					"parameters": {
+						"x": "642",
+						"y": "63 - 760 * (1 - clamp((GO_T - 1) / 0.5, 0, 1) ^ 2)"
+					}
+				},
+				{
+					"id": "set-angle",
+					"objectClass": "GO_Cartaz",
+					"sid": 909217228545440,
+					"parameters": {
+						"angle": "(GO_T < 1.5) ? 0 : (7 * exp((1.5 - GO_T) * 1.6) * sin((GO_T - 1.5) * 400) + 0.7 * sin((GO_T - 1.5) * 60))"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Texto_Menu",
+					"sid": 204220290928869,
+					"parameters": {
+						"text": "left(\"...E A ESCURIDÃO\" & newline & \"SORRIU DE VOLTA.\", int(max(0, GO_T - 1.4) * 22))"
+					}
+				},
+				{
+					"id": "set-x",
+					"objectClass": "Menu_Placa",
+					"sid": 733411116542024,
+					"parameters": {
+						"x": "255 - 480 * (1 - clamp((GO_T - 1.8 - Self.opcao * 0.12) / 0.35, 0, 1)) ^ 3"
+					}
+				},
+				{
+					"id": "set-animation-frame",
+					"objectClass": "Menu_Placa",
+					"sid": 222647820389272,
+					"parameters": {
+						"frame-number": "(Self.opcao = Botao.opcaoSelecionada) ? 1 : 0"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "Botao",
+					"sid": 829545010850150,
+					"parameters": {
+						"x": "118 - 480 * (1 - clamp((GO_T - 1.92) / 0.35, 0, 1)) ^ 3 + sin(GO_T * 260) * 3",
+						"y": "lerp(Self.Y, 395 + Self.opcaoSelecionada * 75, min(1, 12 * dt))"
 					}
 				}
 			],
-			"sid": 887661156771385
+			"sid": 814013330604280,
+			"children": [
+				{
+					"eventType": "comment",
+					"text": "Logo: GAME (Tipo 0) cai de cima e quica; OVER (Tipo 1) chega grande, bate no lugar e faz o logo tremer."
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "GO_Logo",
+							"sid": 753766627413686,
+							"parameters": {
+								"instance-variable": "Tipo",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-position",
+							"objectClass": "GO_Logo",
+							"sid": 850587250741972,
+							"parameters": {
+								"x": "190 + ((GO_T > 1) ? (sin(GO_T * 2600) * 6 * exp((1 - GO_T) * 7) * (1 - Opcoes_Dados.SemTremor)) : 0)",
+								"y": "82 - 260 * (1 - clamp((GO_T - 0.3) / 0.35, 0, 1) ^ 2) - ((GO_T > 0.65) ? (16 * exp((0.65 - GO_T) * 6) * abs(sin((GO_T - 0.65) * 600))) : 0) + sin(GO_T * 70) * 3"
+							}
+						}
+					],
+					"sid": 236909875106763
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "GO_Logo",
+							"sid": 166057761694933,
+							"parameters": {
+								"instance-variable": "Tipo",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-position",
+							"objectClass": "GO_Logo",
+							"sid": 369336498052646,
+							"parameters": {
+								"x": "276 + ((GO_T > 1) ? (sin(GO_T * 2600) * 10 * exp((1 - GO_T) * 7) * (1 - Opcoes_Dados.SemTremor)) : 0)",
+								"y": "218 + sin(GO_T * 70 - 40) * 3"
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "GO_Logo",
+							"sid": 670733245399313,
+							"parameters": {
+								"width": "327 * (1 + 1.6 * (1 - clamp((GO_T - 0.75) / 0.25, 0, 1) ^ 2))",
+								"height": "201 * (1 + 1.6 * (1 - clamp((GO_T - 0.75) / 0.25, 0, 1) ^ 2))"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "GO_Logo",
+							"sid": 919817367119513,
+							"parameters": {
+								"opacity": "clamp((GO_T - 0.75) / 0.15, 0, 1) * 100"
+							}
+						}
+					],
+					"sid": 919860697257937
+				},
+				{
+					"eventType": "comment",
+					"text": "Tinta do cartaz: segue o balanço a partir do alfinete; cada carimbo aparece grande e encolhe até o tamanho certo (BaseW/BaseH)."
+				},
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-position",
+							"objectClass": "GO_Tinta",
+							"sid": 392414600885674,
+							"parameters": {
+								"x": "GO_Cartaz.X + Self.DX * cos(GO_Cartaz.Angle) - Self.DY * sin(GO_Cartaz.Angle)",
+								"y": "GO_Cartaz.Y + Self.DX * sin(GO_Cartaz.Angle) + Self.DY * cos(GO_Cartaz.Angle)"
+							}
+						},
+						{
+							"id": "set-angle",
+							"objectClass": "GO_Tinta",
+							"sid": 528056390941464,
+							"parameters": {
+								"angle": "GO_Cartaz.Angle"
+							}
+						},
+						{
+							"id": "set-size",
+							"objectClass": "GO_Tinta",
+							"sid": 938348476781206,
+							"parameters": {
+								"width": "Self.BaseW * (1 + 0.7 * (1 - clamp((GO_T - 2.4 - Self.Passo * 0.35) / 0.15, 0, 1)))",
+								"height": "Self.BaseH * (1 + 0.7 * (1 - clamp((GO_T - 2.4 - Self.Passo * 0.35) / 0.15, 0, 1)))"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "GO_Tinta",
+							"sid": 247378074264662,
+							"parameters": {
+								"opacity": "clamp((GO_T - 2.4 - Self.Passo * 0.35) * 1000, 0, 100) * Self.Valor"
+							}
+						}
+					],
+					"sid": 647533096299658
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "pick-by-comparison",
+					"objectClass": "System",
+					"sid": 882080370011173,
+					"parameters": {
+						"object": "Menu_Olhos",
+						"expression": "Menu_Olhos.T",
+						"comparison": 3,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Menu_Olhos",
+					"sid": 656500258795545,
+					"parameters": {
+						"animation": "choose(\"Piscar\", \"Piscar\", \"Some\")",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-instvar-value",
+					"objectClass": "Menu_Olhos",
+					"sid": 515008842629860,
+					"parameters": {
+						"instance-variable": "T",
+						"value": "random(1.5, 6)"
+					}
+				}
+			],
+			"sid": 674849792226667
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 498538593416630,
+					"parameters": {
+						"variable": "GO_Marco",
+						"comparison": 0,
+						"value": "0"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 199824801938244,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "0.65"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 861482691235286,
+					"parameters": {
+						"variable": "GO_Marco",
+						"value": "1"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 754244960134340,
+					"parameters": {
+						"audio-file": {
+							"path": "Sfx_HQ_Quadro"
+						},
+						"loop": "not-looping",
+						"volume": "(-8) + Opcoes_Dados.dBE",
+						"stereo-pan": "0",
+						"tag-optional": "\"sfx\""
+					}
+				}
+			],
+			"sid": 875913391436024
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 148062192004097,
+					"parameters": {
+						"variable": "GO_Marco",
+						"comparison": 0,
+						"value": "1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 122232016318573,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "1"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 498559172227688,
+					"parameters": {
+						"variable": "GO_Marco",
+						"value": "2"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 941482847874828,
+					"parameters": {
+						"audio-file": {
+							"path": "Boss_Impacto"
+						},
+						"loop": "not-looping",
+						"volume": "(-10) + Opcoes_Dados.dBE",
+						"stereo-pan": "0",
+						"tag-optional": "\"sfx\""
+					}
+				}
+			],
+			"sid": 657768341544823
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 931011119232772,
+					"parameters": {
+						"variable": "GO_Marco",
+						"comparison": 0,
+						"value": "2"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 669255874550926,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "1.5"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 674282064916979,
+					"parameters": {
+						"variable": "GO_Marco",
+						"value": "3"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 285163089805068,
+					"parameters": {
+						"audio-file": {
+							"path": "Sfx_HQ_Quadro"
+						},
+						"loop": "not-looping",
+						"volume": "(-6) + Opcoes_Dados.dBE",
+						"stereo-pan": "0",
+						"tag-optional": "\"sfx\""
+					}
+				}
+			],
+			"sid": 668238832148518
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 965110369039935,
+					"parameters": {
+						"variable": "GO_Marco",
+						"comparison": 0,
+						"value": "3"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 274830492173073,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "1.9"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 220615220700133,
+					"parameters": {
+						"variable": "GO_Marco",
+						"value": "4"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "GO_Coracao",
+					"sid": 859545302053609,
+					"parameters": {
+						"animation": "\"Racha\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 265596522923553,
+					"parameters": {
+						"audio-file": {
+							"path": "Sfx_Barril_Racha"
+						},
+						"loop": "not-looping",
+						"volume": "(-10) + Opcoes_Dados.dBE",
+						"stereo-pan": "0",
+						"tag-optional": "\"sfx\""
+					}
+				}
+			],
+			"sid": 187695524731724
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-animation-finished",
+					"objectClass": "GO_Coracao",
+					"sid": 910612527664497,
+					"parameters": {
+						"animation": "\"Racha\""
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "GO_Coracao",
+					"sid": 883016572914590,
+					"parameters": {
+						"animation": "\"Partido\"",
+						"from": "beginning"
+					}
+				}
+			],
+			"sid": 516833828593865
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 510762093173564,
+					"parameters": {
+						"variable": "GO_Passo",
+						"comparison": 2,
+						"value": "5"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 334109193717050,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "2.4 + GO_Passo * 0.35"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 904214128054295,
+					"parameters": {
+						"variable": "GO_Passo",
+						"value": "1"
+					}
+				}
+			],
+			"sid": 567891241497000,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 653306403612922,
+							"parameters": {
+								"variable": "GO_Passo",
+								"comparison": 2,
+								"value": "5"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 922806691475833,
+							"parameters": {
+								"audio-file": {
+									"path": "Sfx_HQ_Quadro"
+								},
+								"loop": "not-looping",
+								"volume": "(-12) + Opcoes_Dados.dBE",
+								"stereo-pan": "0",
+								"tag-optional": "\"sfx\""
+							}
+						}
+					],
+					"sid": 134054435609812
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 145959225910555
+						}
+					],
+					"actions": [
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 814817975156707,
+							"parameters": {
+								"audio-file": {
+									"path": "Sfx_MC_Carimbo"
+								},
+								"loop": "not-looping",
+								"volume": "(-8) + Opcoes_Dados.dBE",
+								"stereo-pan": "0",
+								"tag-optional": "\"sfx\""
+							}
+						}
+					],
+					"sid": 937520101174571
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 671375561241828,
+					"parameters": {
+						"key": 40
+					}
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 623210726521674,
+					"parameters": {
+						"key": 83
+					}
+				}
+			],
+			"actions": [],
+			"sid": 296168986710260,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 173338427600083,
+							"parameters": {
+								"variable": "GO_T",
+								"comparison": 5,
+								"value": "2"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 905680226647594,
+							"parameters": {
+								"variable": "GO_Saida",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-instvar-value",
+							"objectClass": "Botao",
+							"sid": 852779311747226,
+							"parameters": {
+								"instance-variable": "opcaoSelecionada",
+								"value": "2"
+							}
+						}
+					],
+					"sid": 192039925490240
+				}
+			],
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 853598123879361,
+					"parameters": {
+						"key": 38
+					}
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 365695064808286,
+					"parameters": {
+						"key": 87
+					}
+				}
+			],
+			"actions": [],
+			"sid": 127514387522380,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 843277022113461,
+							"parameters": {
+								"variable": "GO_T",
+								"comparison": 5,
+								"value": "2"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 845144596628516,
+							"parameters": {
+								"variable": "GO_Saida",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-instvar-value",
+							"objectClass": "Botao",
+							"sid": 297694974901422,
+							"parameters": {
+								"instance-variable": "opcaoSelecionada",
+								"value": "1"
+							}
+						}
+					],
+					"sid": 123232644424783
+				}
+			],
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "cursor-is-over-object",
+					"objectClass": "Mouse",
+					"sid": 445609704788381,
+					"parameters": {
+						"object": "Menu_Placa"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 410149683098107,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "2"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 732655026678665,
+					"parameters": {
+						"variable": "GO_Saida",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-instvar-value",
+					"objectClass": "Botao",
+					"sid": 469671374827132,
+					"parameters": {
+						"instance-variable": "opcaoSelecionada",
+						"value": "Menu_Placa.opcao"
+					}
+				}
+			],
+			"sid": 521737280226170
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 870712440312713,
+					"parameters": {
+						"key": 13
+					}
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 997772231937018,
+					"parameters": {
+						"key": 32
+					}
+				}
+			],
+			"actions": [],
+			"sid": 697882518143645,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 945760494752825,
+							"parameters": {
+								"variable": "GO_T",
+								"comparison": 5,
+								"value": "2"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 399921467694984,
+							"parameters": {
+								"variable": "GO_Saida",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 159475053418803,
+							"parameters": {
+								"variable": "GO_Saida",
+								"value": "Botao.opcaoSelecionada"
+							}
+						}
+					],
+					"sid": 877297120420054
+				}
+			],
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 154465295810978,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "Menu_Placa"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 899172387546832,
+					"parameters": {
+						"variable": "GO_T",
+						"comparison": 5,
+						"value": "2"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 954355788960649,
+					"parameters": {
+						"variable": "GO_Saida",
+						"comparison": 0,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 949744965970787,
+					"parameters": {
+						"variable": "GO_Saida",
+						"value": "Menu_Placa.opcao"
+					}
+				}
+			],
+			"sid": 541546670461612
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-two-values",
+					"objectClass": "System",
+					"sid": 246773403888048,
+					"parameters": {
+						"first-value": "Botao.opcaoSelecionada",
+						"comparison": 1,
+						"second-value": "GO_SelAnt"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 572712282595994,
+					"parameters": {
+						"variable": "GO_SelAnt",
+						"value": "Botao.opcaoSelecionada"
+					}
+				},
+				{
+					"id": "play",
+					"objectClass": "Audio",
+					"sid": 630102650892329,
+					"parameters": {
+						"audio-file": {
+							"path": "Sfx_Menu_Mover"
+						},
+						"loop": "not-looping",
+						"volume": "(-10) + Opcoes_Dados.dBE",
+						"stereo-pan": "0",
+						"tag-optional": "\"sfx\""
+					}
+				}
+			],
+			"sid": 847382960373749
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 776182277105064,
+					"parameters": {
+						"variable": "GO_Saida",
+						"comparison": 4,
+						"value": "0"
+					}
+				}
+			],
+			"actions": [],
+			"sid": 965124298480571,
+			"children": [
+				{
+					"eventType": "comment",
+					"text": "Opção escolhida: som, a tela escurece em 0,5 s e troca de layout. TENTAR DE NOVO vai direto para a Sala_Inicial, que zera a run no começo."
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 139941357514217,
+							"parameters": {
+								"variable": "GO_SaidaT",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "play",
+							"objectClass": "Audio",
+							"sid": 859256127638986,
+							"parameters": {
+								"audio-file": {
+									"path": "Sfx_Menu_Ok"
+								},
+								"loop": "not-looping",
+								"volume": "(-6) + Opcoes_Dados.dBE",
+								"stereo-pan": "0",
+								"tag-optional": "\"sfx\""
+							}
+						}
+					],
+					"sid": 314100205327444
+				},
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "add-to-eventvar",
+							"objectClass": "System",
+							"sid": 141813611974379,
+							"parameters": {
+								"variable": "GO_SaidaT",
+								"value": "dt"
+							}
+						}
+					],
+					"sid": 193264421816255
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 237499692439236,
+							"parameters": {
+								"variable": "GO_SaidaT",
+								"comparison": 5,
+								"value": "0.6"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 657593446233513,
+							"parameters": {
+								"variable": "GO_Saida",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "go-to-layout",
+							"objectClass": "System",
+							"sid": 649975276135448,
+							"parameters": {
+								"layout": "Sala_Inicial"
+							}
+						}
+					],
+					"sid": 259324165907128
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 145511242122961,
+							"parameters": {
+								"variable": "GO_SaidaT",
+								"comparison": 5,
+								"value": "0.6"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 534321355298255,
+							"parameters": {
+								"variable": "GO_Saida",
+								"comparison": 0,
+								"value": "2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "go-to-layout",
+							"objectClass": "System",
+							"sid": 440476170220882,
+							"parameters": {
+								"layout": "Menu"
+							}
+						}
+					],
+					"sid": 223035841779842
+				}
+			]
 		}
 	],
 	"sid": 592024274680638

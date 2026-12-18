@@ -1,0 +1,23 @@
+{
+	"name": "Texto_Menu_Centro",
+	"plugin-id": "Spritefont2",
+	"sid": 132857624130722,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"image": {
+		"width": 256,
+		"height": 112,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 4787255,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

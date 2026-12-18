@@ -1,0 +1,308 @@
+{
+	"name": "Mira_Merc",
+	"plugin-id": "Sprite",
+	"sid": 573049330555347,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Papel",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 119214318653836
+		},
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 558422568359171
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 9073252,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 4025315,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 120541735518556,
+				"name": "Mira",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 10
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 3717239,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 9882056,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 710325480146133,
+				"name": "Trava",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 16
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 6251052,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 2375431,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 7773914,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 378398960602018,
+				"name": "Tiro",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 30
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 4810129,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 36,
+						"height": 15,
+						"originX": 0,
+						"originY": 0.5,
+						"imageSpriteId": 3401287,
+						"collisionPoly": {
+							"points": [
+								0,
+								0.3,
+								1,
+								0.3,
+								1,
+								0.7,
+								0,
+								0.7
+							]
+						}
+					}
+				],
+				"sid": 456211025063046,
+				"name": "Faca",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 12
+			}
+		],
+		"subfolders": []
+	}
+}

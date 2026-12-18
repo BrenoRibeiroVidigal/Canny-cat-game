@@ -1,0 +1,249 @@
+{
+	"name": "Bala_Merc",
+	"plugin-id": "Sprite",
+	"sid": 576703495901114,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Ang",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 217359372911360
+		},
+		{
+			"name": "V",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 132878314549377
+		},
+		{
+			"name": "Vida_T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 995125924719966
+		},
+		{
+			"name": "Alc",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 238561262781695
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 42,
+						"height": 15,
+						"originX": 0.8,
+						"originY": 0.5,
+						"imageSpriteId": 5130836,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.2,
+								0.95,
+								0.2,
+								0.95,
+								0.8,
+								0.25,
+								0.8
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 42,
+						"height": 15,
+						"originX": 0.8,
+						"originY": 0.5,
+						"imageSpriteId": 1558342,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.2,
+								0.95,
+								0.2,
+								0.95,
+								0.8,
+								0.25,
+								0.8
+							]
+						}
+					}
+				],
+				"sid": 855111467176457,
+				"name": "Leve",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 20
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 60,
+						"height": 24,
+						"originX": 0.8,
+						"originY": 0.5,
+						"imageSpriteId": 7278809,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.2,
+								0.95,
+								0.2,
+								0.95,
+								0.8,
+								0.25,
+								0.8
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 60,
+						"height": 24,
+						"originX": 0.8,
+						"originY": 0.5,
+						"imageSpriteId": 9584530,
+						"collisionPoly": {
+							"points": [
+								0.25,
+								0.2,
+								0.95,
+								0.2,
+								0.95,
+								0.8,
+								0.25,
+								0.8
+							]
+						}
+					}
+				],
+				"sid": 293175340987957,
+				"name": "Pesada",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 20
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 21,
+						"height": 21,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 9109487,
+						"collisionPoly": {
+							"points": [
+								0.8141,
+								0.6301,
+								0.6301,
+								0.8141,
+								0.3699,
+								0.8141,
+								0.1859,
+								0.6301,
+								0.1859,
+								0.3699,
+								0.3699,
+								0.1859,
+								0.6301,
+								0.1859,
+								0.8141,
+								0.3699
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 21,
+						"height": 21,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 6669811,
+						"collisionPoly": {
+							"points": [
+								0.8141,
+								0.6301,
+								0.6301,
+								0.8141,
+								0.3699,
+								0.8141,
+								0.1859,
+								0.6301,
+								0.1859,
+								0.3699,
+								0.3699,
+								0.1859,
+								0.6301,
+								0.1859,
+								0.8141,
+								0.3699
+							]
+						}
+					}
+				],
+				"sid": 958146884603704,
+				"name": "Chumbo",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 20
+			}
+		],
+		"subfolders": []
+	}
+}

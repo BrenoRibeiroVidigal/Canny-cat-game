@@ -1,10 +1,51 @@
 {
 	"name": "Sala_Abismo_Templo",
+	"sid": 212991488790517,
+	"nonworld-instances": [],
+	"effectTypes": [],
+	"width": 1920,
+	"height": 1920,
+	"unboundedScrolling": false,
+	"sampling": "auto",
+	"ambientLight": 0.03,
+	"vpX": 0.5,
+	"vpY": 0.5,
+	"projection": "perspective",
+	"eventSheet": "Logica_Principal",
 	"layers": [
 		{
 			"name": "Fundo",
 			"overriden": 0,
 			"subLayers": [],
+			"sid": 257971223010751,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0.02,
+				0.02,
+				0.04,
+				1
+			],
+			"isTransparent": false,
+			"sampling": "auto",
+			"parallaxX": 1,
+			"parallaxY": 1,
+			"scaleRate": 1,
+			"forceOwnTexture": false,
+			"renderingMode": "3d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false,
 			"instances": [
 				{
 					"type": "Fundo_Abismo_Templo",
@@ -24,10 +65,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 480,
-						"y": 320,
-						"width": 960,
-						"height": 640,
+						"x": 480.0,
+						"y": 320.0,
+						"width": 960.0,
+						"height": 640.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -58,10 +99,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1440,
-						"y": 320,
-						"width": 960,
-						"height": 640,
+						"x": 1440.0,
+						"y": 320.0,
+						"width": 960.0,
+						"height": 640.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -92,10 +133,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 480,
-						"y": 960,
-						"width": 960,
-						"height": 640,
+						"x": 480.0,
+						"y": 960.0,
+						"width": 960.0,
+						"height": 640.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -126,10 +167,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1440,
-						"y": 960,
-						"width": 960,
-						"height": 640,
+						"x": 1440.0,
+						"y": 960.0,
+						"width": 960.0,
+						"height": 640.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -160,10 +201,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 480,
-						"y": 1600,
-						"width": 960,
-						"height": 640,
+						"x": 480.0,
+						"y": 1600.0,
+						"width": 960.0,
+						"height": 640.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -194,10 +235,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1440,
-						"y": 1600,
-						"width": 960,
-						"height": 640,
+						"x": 1440.0,
+						"y": 1600.0,
+						"width": 960.0,
+						"height": 640.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -230,12 +271,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 720,
-						"y": 810,
-						"width": 480,
-						"height": 300,
-						"originX": 0,
-						"originY": 0,
+						"x": 720.0,
+						"y": 810.0,
+						"width": 480.0,
+						"height": 300.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -266,12 +307,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1233,
-						"y": 1599,
-						"width": 132,
-						"height": 84,
-						"originX": 0,
-						"originY": 0,
+						"x": 1233.0,
+						"y": 1599.0,
+						"width": 132.0,
+						"height": 84.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -302,12 +343,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 555,
-						"y": 1599,
-						"width": 132,
-						"height": 84,
-						"originX": 0,
-						"originY": 0,
+						"x": 555.0,
+						"y": 1599.0,
+						"width": 132.0,
+						"height": 84.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -338,12 +379,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 828,
-						"y": 906,
-						"width": 264,
-						"height": 108,
-						"originX": 0,
-						"originY": 0,
+						"x": 828.0,
+						"y": 906.0,
+						"width": 264.0,
+						"height": 108.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -374,12 +415,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 90,
-						"y": 1383,
-						"width": 33,
-						"height": 36,
-						"originX": 0,
-						"originY": 0,
+						"x": 90.0,
+						"y": 1383.0,
+						"width": 33.0,
+						"height": 36.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -410,12 +451,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1794,
-						"y": 1392,
-						"width": 36,
-						"height": 21,
-						"originX": 0,
-						"originY": 0,
+						"x": 1794.0,
+						"y": 1392.0,
+						"width": 36.0,
+						"height": 21.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -446,12 +487,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1359,
-						"y": 1458,
-						"width": 60,
-						"height": 33,
-						"originX": 0,
-						"originY": 0,
+						"x": 1359.0,
+						"y": 1458.0,
+						"width": 60.0,
+						"height": 33.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -482,12 +523,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 801,
-						"y": 222,
-						"width": 69,
-						"height": 45,
-						"originX": 0,
-						"originY": 0,
+						"x": 801.0,
+						"y": 222.0,
+						"width": 69.0,
+						"height": 45.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -518,12 +559,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 345,
-						"y": 765,
-						"width": 78,
-						"height": 45,
-						"originX": 0,
-						"originY": 0,
+						"x": 345.0,
+						"y": 765.0,
+						"width": 78.0,
+						"height": 45.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -554,12 +595,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1275,
-						"y": 1233,
-						"width": 63,
-						"height": 45,
-						"originX": 0,
-						"originY": 0,
+						"x": 1275.0,
+						"y": 1233.0,
+						"width": 63.0,
+						"height": 45.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -590,12 +631,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1647,
-						"y": 1293,
-						"width": 39,
-						"height": 45,
-						"originX": 0,
-						"originY": 0,
+						"x": 1647.0,
+						"y": 1293.0,
+						"width": 39.0,
+						"height": 45.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -626,12 +667,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1464,
-						"y": 1335,
-						"width": 45,
-						"height": 48,
-						"originX": 0,
-						"originY": 0,
+						"x": 1464.0,
+						"y": 1335.0,
+						"width": 45.0,
+						"height": 48.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -662,12 +703,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 303,
-						"y": 1290,
-						"width": 42,
-						"height": 36,
-						"originX": 0,
-						"originY": 0,
+						"x": 303.0,
+						"y": 1290.0,
+						"width": 42.0,
+						"height": 36.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -698,12 +739,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1215,
-						"y": 1137,
-						"width": 30,
-						"height": 51,
-						"originX": 0,
-						"originY": 0,
+						"x": 1215.0,
+						"y": 1137.0,
+						"width": 30.0,
+						"height": 51.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -734,12 +775,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 345,
-						"y": 1473,
-						"width": 54,
-						"height": 15,
-						"originX": 0,
-						"originY": 0,
+						"x": 345.0,
+						"y": 1473.0,
+						"width": 54.0,
+						"height": 15.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -770,12 +811,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1794,
-						"y": 591,
-						"width": 33,
-						"height": 15,
-						"originX": 0,
-						"originY": 0,
+						"x": 1794.0,
+						"y": 591.0,
+						"width": 33.0,
+						"height": 15.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -806,12 +847,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 321,
-						"y": 1083,
-						"width": 36,
-						"height": 30,
-						"originX": 0,
-						"originY": 0,
+						"x": 321.0,
+						"y": 1083.0,
+						"width": 36.0,
+						"height": 30.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -842,12 +883,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 762,
-						"y": 1359,
-						"width": 27,
-						"height": 42,
-						"originX": 0,
-						"originY": 0,
+						"x": 762.0,
+						"y": 1359.0,
+						"width": 27.0,
+						"height": 42.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -878,12 +919,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1035,
-						"y": 381,
-						"width": 57,
-						"height": 15,
-						"originX": 0,
-						"originY": 0,
+						"x": 1035.0,
+						"y": 381.0,
+						"width": 57.0,
+						"height": 15.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -914,12 +955,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 783,
-						"y": 951,
-						"width": 36,
-						"height": 18,
-						"originX": 0,
-						"originY": 0,
+						"x": 783.0,
+						"y": 951.0,
+						"width": 36.0,
+						"height": 18.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -950,12 +991,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1101,
-						"y": 951,
-						"width": 36,
-						"height": 18,
-						"originX": 0,
-						"originY": 0,
+						"x": 1101.0,
+						"y": 951.0,
+						"width": 36.0,
+						"height": 18.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -986,12 +1027,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 429,
-						"y": 1062,
-						"width": 48,
-						"height": 15,
-						"originX": 0,
-						"originY": 0,
+						"x": 429.0,
+						"y": 1062.0,
+						"width": 48.0,
+						"height": 15.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1022,12 +1063,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 90,
-						"y": 579,
-						"width": 30,
-						"height": 24,
-						"originX": 0,
-						"originY": 0,
+						"x": 90.0,
+						"y": 579.0,
+						"width": 30.0,
+						"height": 24.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1058,12 +1099,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 66,
-						"y": 1479,
-						"width": 15,
-						"height": 48,
-						"originX": 0,
-						"originY": 0,
+						"x": 66.0,
+						"y": 1479.0,
+						"width": 15.0,
+						"height": 48.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1094,12 +1135,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 87,
-						"y": 1134,
-						"width": 21,
-						"height": 36,
-						"originX": 0,
-						"originY": 0,
+						"x": 87.0,
+						"y": 1134.0,
+						"width": 21.0,
+						"height": 36.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1130,12 +1171,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 291,
-						"y": 39,
-						"width": 12,
-						"height": 33,
-						"originX": 0,
-						"originY": 0,
+						"x": 291.0,
+						"y": 39.0,
+						"width": 12.0,
+						"height": 33.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1166,12 +1207,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 90,
-						"y": 1053,
-						"width": 18,
-						"height": 30,
-						"originX": 0,
-						"originY": 0,
+						"x": 90.0,
+						"y": 1053.0,
+						"width": 18.0,
+						"height": 30.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1202,12 +1243,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 96,
-						"y": 1719,
-						"width": 18,
-						"height": 30,
-						"originX": 0,
-						"originY": 0,
+						"x": 96.0,
+						"y": 1719.0,
+						"width": 18.0,
+						"height": 30.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1238,12 +1279,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1857,
-						"y": 1128,
-						"width": 24,
-						"height": 21,
-						"originX": 0,
-						"originY": 0,
+						"x": 1857.0,
+						"y": 1128.0,
+						"width": 24.0,
+						"height": 21.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1274,12 +1315,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1059,
-						"y": 882,
-						"width": 24,
-						"height": 24,
-						"originX": 0,
-						"originY": 0,
+						"x": 1059.0,
+						"y": 882.0,
+						"width": 24.0,
+						"height": 24.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1310,12 +1351,12 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 396,
-						"y": 1452,
-						"width": 18,
-						"height": 24,
-						"originX": 0,
-						"originY": 0,
+						"x": 396.0,
+						"y": 1452.0,
+						"width": 18.0,
+						"height": 24.0,
+						"originX": 0.0,
+						"originY": 0.0,
 						"color": [
 							1,
 							1,
@@ -1344,8 +1385,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 136,
+						"x": 960.0,
+						"y": 136.0,
 						"width": 84,
 						"height": 12,
 						"originX": 0.5,
@@ -1378,9 +1419,9 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 330,
-						"y": 330,
-						"width": 150,
+						"x": 330.0,
+						"y": 330.0,
+						"width": 150.0,
 						"height": 92.85714285714286,
 						"originX": 0.5,
 						"originY": 0.5,
@@ -1412,9 +1453,9 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1590,
-						"y": 1620,
-						"width": 150,
+						"x": 1590.0,
+						"y": 1620.0,
+						"width": 150.0,
 						"height": 92.85714285714286,
 						"originX": 0.5,
 						"originY": 0.5,
@@ -1441,15 +1482,15 @@
 					"sid": 739180533088489,
 					"tags": "",
 					"instanceVariables": {
-						"T": 0
+						"T": 0.0
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 676,
-						"y": 760,
+						"x": 676.0,
+						"y": 760.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1477,15 +1518,15 @@
 					"sid": 850679192739197,
 					"tags": "",
 					"instanceVariables": {
-						"T": 0
+						"T": 0.0
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 724,
-						"y": 760,
+						"x": 724.0,
+						"y": 760.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1513,15 +1554,15 @@
 					"sid": 376467338999670,
 					"tags": "",
 					"instanceVariables": {
-						"T": 0
+						"T": 0.0
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 676,
-						"y": 808,
+						"x": 676.0,
+						"y": 808.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1549,15 +1590,15 @@
 					"sid": 633055873707517,
 					"tags": "",
 					"instanceVariables": {
-						"T": 0
+						"T": 0.0
 					},
 					"behaviors": {},
 					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 724,
-						"y": 808,
+						"x": 724.0,
+						"y": 808.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1592,8 +1633,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1196,
-						"y": 760,
+						"x": 1196.0,
+						"y": 760.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1628,8 +1669,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1244,
-						"y": 760,
+						"x": 1244.0,
+						"y": 760.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1664,8 +1705,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1196,
-						"y": 808,
+						"x": 1196.0,
+						"y": 808.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1700,8 +1741,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1244,
-						"y": 808,
+						"x": 1244.0,
+						"y": 808.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1736,8 +1777,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 900,
-						"y": 1530,
+						"x": 900.0,
+						"y": 1530.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1772,8 +1813,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 948,
-						"y": 1530,
+						"x": 948.0,
+						"y": 1530.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1808,8 +1849,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 996,
-						"y": 1530,
+						"x": 996.0,
+						"y": 1530.0,
 						"width": 48,
 						"height": 66,
 						"originX": 0.5,
@@ -1842,8 +1883,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 250,
-						"y": 1700,
+						"x": 250.0,
+						"y": 1700.0,
 						"width": 99,
 						"height": 42,
 						"originX": 0.36363636363636365,
@@ -1876,8 +1917,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1670,
-						"y": 250,
+						"x": 1670.0,
+						"y": 250.0,
 						"width": 99,
 						"height": 42,
 						"originX": 0.36363636363636365,
@@ -1910,10 +1951,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1090,
-						"y": 1070,
-						"width": 16,
-						"height": 16,
+						"x": 1090.0,
+						"y": 1070.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -1944,10 +1985,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 230,
-						"y": 270,
-						"width": 16,
-						"height": 16,
+						"x": 230.0,
+						"y": 270.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -1978,10 +2019,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 330,
-						"y": 1730,
-						"width": 16,
-						"height": 16,
+						"x": 330.0,
+						"y": 1730.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2012,10 +2053,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1690,
-						"y": 350,
-						"width": 16,
-						"height": 16,
+						"x": 1690.0,
+						"y": 350.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2046,10 +2087,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1690,
-						"y": 1730,
-						"width": 16,
-						"height": 16,
+						"x": 1690.0,
+						"y": 1730.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2080,10 +2121,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 970,
-						"y": 250,
-						"width": 16,
-						"height": 16,
+						"x": 970.0,
+						"y": 250.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2114,10 +2155,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 230,
-						"y": 1010,
-						"width": 16,
-						"height": 16,
+						"x": 230.0,
+						"y": 1010.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2148,10 +2189,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1690,
-						"y": 970,
-						"width": 16,
-						"height": 16,
+						"x": 1690.0,
+						"y": 970.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2182,10 +2223,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 670,
-						"y": 690,
-						"width": 16,
-						"height": 16,
+						"x": 670.0,
+						"y": 690.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2216,10 +2257,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1170,
-						"y": 1590,
-						"width": 16,
-						"height": 16,
+						"x": 1170.0,
+						"y": 1590.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2250,10 +2291,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 650,
-						"y": 1330,
-						"width": 16,
-						"height": 16,
+						"x": 650.0,
+						"y": 1330.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2284,10 +2325,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1290,
-						"y": 630,
-						"width": 16,
-						"height": 16,
+						"x": 1290.0,
+						"y": 630.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2318,10 +2359,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1510,
-						"y": 1350,
-						"width": 16,
-						"height": 16,
+						"x": 1510.0,
+						"y": 1350.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2352,10 +2393,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 610,
-						"y": 310,
-						"width": 16,
-						"height": 16,
+						"x": 610.0,
+						"y": 310.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2386,10 +2427,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 290,
-						"y": 630,
-						"width": 16,
-						"height": 16,
+						"x": 290.0,
+						"y": 630.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2420,10 +2461,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 270,
-						"y": 1370,
-						"width": 16,
-						"height": 16,
+						"x": 270.0,
+						"y": 1370.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2454,10 +2495,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 690,
-						"y": 1690,
-						"width": 16,
-						"height": 16,
+						"x": 690.0,
+						"y": 1690.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2488,10 +2529,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1330,
-						"y": 270,
-						"width": 16,
-						"height": 16,
+						"x": 1330.0,
+						"y": 270.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2522,10 +2563,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 750,
-						"y": 1010,
-						"width": 16,
-						"height": 16,
+						"x": 750.0,
+						"y": 1010.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2556,10 +2597,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 990,
-						"y": 750,
-						"width": 16,
-						"height": 16,
+						"x": 990.0,
+						"y": 750.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2590,10 +2631,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1610,
-						"y": 650,
-						"width": 16,
-						"height": 16,
+						"x": 1610.0,
+						"y": 650.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2624,10 +2665,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 970,
-						"y": 1350,
-						"width": 16,
-						"height": 16,
+						"x": 970.0,
+						"y": 1350.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2658,10 +2699,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1370,
-						"y": 1110,
-						"width": 16,
-						"height": 16,
+						"x": 1370.0,
+						"y": 1110.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2692,10 +2733,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1410,
-						"y": 1730,
-						"width": 16,
-						"height": 16,
+						"x": 1410.0,
+						"y": 1730.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2726,10 +2767,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 850,
-						"y": 490,
-						"width": 16,
-						"height": 16,
+						"x": 850.0,
+						"y": 490.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2760,10 +2801,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 450,
-						"y": 1150,
-						"width": 16,
-						"height": 16,
+						"x": 450.0,
+						"y": 1150.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2794,10 +2835,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1230,
-						"y": 1330,
-						"width": 16,
-						"height": 16,
+						"x": 1230.0,
+						"y": 1330.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2828,10 +2869,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 490,
-						"y": 1530,
-						"width": 16,
-						"height": 16,
+						"x": 490.0,
+						"y": 1530.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2862,10 +2903,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1110,
-						"y": 450,
-						"width": 16,
-						"height": 16,
+						"x": 1110.0,
+						"y": 450.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2896,10 +2937,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1230,
-						"y": 870,
-						"width": 16,
-						"height": 16,
+						"x": 1230.0,
+						"y": 870.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2930,10 +2971,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 410,
-						"y": 430,
-						"width": 16,
-						"height": 16,
+						"x": 410.0,
+						"y": 430.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2964,10 +3005,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1470,
-						"y": 450,
-						"width": 16,
-						"height": 16,
+						"x": 1470.0,
+						"y": 450.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2998,10 +3039,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1690,
-						"y": 1210,
-						"width": 16,
-						"height": 16,
+						"x": 1690.0,
+						"y": 1210.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3032,10 +3073,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1690,
-						"y": 1490,
-						"width": 16,
-						"height": 16,
+						"x": 1690.0,
+						"y": 1490.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3066,10 +3107,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 450,
-						"y": 790,
-						"width": 16,
-						"height": 16,
+						"x": 450.0,
+						"y": 790.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3100,10 +3141,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 810,
-						"y": 1510,
-						"width": 16,
-						"height": 16,
+						"x": 810.0,
+						"y": 1510.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3134,10 +3175,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1430,
-						"y": 790,
-						"width": 16,
-						"height": 16,
+						"x": 1430.0,
+						"y": 790.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3168,10 +3209,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1370,
-						"y": 1510,
-						"width": 16,
-						"height": 16,
+						"x": 1370.0,
+						"y": 1510.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3202,10 +3243,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 870,
-						"y": 1170,
-						"width": 16,
-						"height": 16,
+						"x": 870.0,
+						"y": 1170.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3236,10 +3277,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 230,
-						"y": 810,
-						"width": 16,
-						"height": 16,
+						"x": 230.0,
+						"y": 810.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3270,10 +3311,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 810,
-						"y": 830,
-						"width": 16,
-						"height": 16,
+						"x": 810.0,
+						"y": 830.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3304,10 +3345,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 510,
-						"y": 590,
-						"width": 16,
-						"height": 16,
+						"x": 510.0,
+						"y": 590.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3338,10 +3379,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 630,
-						"y": 870,
-						"width": 16,
-						"height": 16,
+						"x": 630.0,
+						"y": 870.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3372,10 +3413,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 230,
-						"y": 1550,
-						"width": 16,
-						"height": 16,
+						"x": 230.0,
+						"y": 1550.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3406,10 +3447,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 790,
-						"y": 270,
-						"width": 16,
-						"height": 16,
+						"x": 790.0,
+						"y": 270.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3440,10 +3481,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 250,
-						"y": 1190,
-						"width": 16,
-						"height": 16,
+						"x": 250.0,
+						"y": 1190.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3474,10 +3515,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 450,
-						"y": 1350,
-						"width": 16,
-						"height": 16,
+						"x": 450.0,
+						"y": 1350.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3508,10 +3549,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 510,
-						"y": 1710,
-						"width": 16,
-						"height": 16,
+						"x": 510.0,
+						"y": 1710.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3542,10 +3583,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1150,
-						"y": 270,
-						"width": 16,
-						"height": 16,
+						"x": 1150.0,
+						"y": 270.0,
+						"width": 16.0,
+						"height": 16.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -3558,8 +3599,13 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 257971223010751,
+			]
+		},
+		{
+			"name": "Camada 1",
+			"overriden": 0,
+			"subLayers": [],
+			"sid": 606378657502498,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -3571,12 +3617,12 @@
 				1
 			],
 			"backgroundColor": [
-				0.02,
-				0.02,
-				0.04,
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
 				1
 			],
-			"isTransparent": false,
+			"isTransparent": true,
 			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
@@ -3587,12 +3633,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Camada 1",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Barril_Explosivo",
@@ -3626,8 +3667,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 250,
-						"y": 1700,
+						"x": 250.0,
+						"y": 1700.0,
 						"width": 54,
 						"height": 66,
 						"originX": 0.5,
@@ -3674,8 +3715,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1670,
-						"y": 250,
+						"x": 1670.0,
+						"y": 250.0,
 						"width": 54,
 						"height": 66,
 						"originX": 0.5,
@@ -3716,17 +3757,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 0,
-						"y": 0,
-						"width": 918,
-						"height": 172,
+						"x": 0.0,
+						"y": 0.0,
+						"width": 918.0,
+						"height": 172.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -3758,17 +3799,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1002,
-						"y": 0,
-						"width": 918,
-						"height": 172,
+						"x": 1002.0,
+						"y": 0.0,
+						"width": 918.0,
+						"height": 172.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -3800,17 +3841,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 918,
-						"y": 0,
-						"width": 84,
-						"height": 126,
+						"x": 918.0,
+						"y": 0.0,
+						"width": 84.0,
+						"height": 126.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -3842,17 +3883,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 0,
-						"y": 0,
-						"width": 150,
-						"height": 1920,
+						"x": 0.0,
+						"y": 0.0,
+						"width": 150.0,
+						"height": 1920.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -3884,17 +3925,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1770,
-						"y": 0,
-						"width": 150,
-						"height": 1920,
+						"x": 1770.0,
+						"y": 0.0,
+						"width": 150.0,
+						"height": 1920.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -3926,17 +3967,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 0,
-						"y": 1814,
-						"width": 908,
-						"height": 106,
+						"x": 0.0,
+						"y": 1814.0,
+						"width": 908.0,
+						"height": 106.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -3968,17 +4009,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1012,
-						"y": 1814,
-						"width": 908,
-						"height": 106,
+						"x": 1012.0,
+						"y": 1814.0,
+						"width": 908.0,
+						"height": 106.0,
 						"originX": 0,
 						"originY": 0,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -4010,10 +4051,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 435,
-						"y": 964,
-						"width": 186,
-						"height": 174,
+						"x": 435.0,
+						"y": 964.0,
+						"width": 186.0,
+						"height": 174.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -4052,10 +4093,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1485,
-						"y": 964,
-						"width": 186,
-						"height": 174,
+						"x": 1485.0,
+						"y": 964.0,
+						"width": 186.0,
+						"height": 174.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -4094,10 +4135,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 960,
-						"width": 160,
-						"height": 104,
+						"x": 960.0,
+						"y": 960.0,
+						"width": 160.0,
+						"height": 104.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -4140,8 +4181,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 125,
+						"x": 960.0,
+						"y": 125.0,
 						"width": 270,
 						"height": 210,
 						"originX": 0.5,
@@ -4186,8 +4227,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 1820,
+						"x": 960.0,
+						"y": 1820.0,
 						"width": 270,
 						"height": 210,
 						"originX": 0.5,
@@ -4233,12 +4274,17 @@
 						"Regen_T": 0,
 						"Pressa_T": 0,
 						"Vida_Max": 0,
-						"Elo": 0,
 						"Alerta": false,
 						"Fase": 0,
 						"T": 0,
-						"Recarga": 1,
-						"Rajada": 0
+						"Recarga": 1.0,
+						"Rajada": 0,
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -4291,10 +4337,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 430,
-						"width": 120,
-						"height": 105,
+						"x": 960.0,
+						"y": 430.0,
+						"width": 120.0,
+						"height": 105.0,
 						"originX": 0.5,
 						"originY": 0.6,
 						"color": [
@@ -4338,14 +4384,19 @@
 						"Regen_T": 0,
 						"Pressa_T": 0,
 						"Vida_Max": 0,
-						"Elo": 0,
 						"Fase": 0,
 						"T": 0,
 						"Recarga": 1.2,
 						"Alvo_X": 0,
 						"Alvo_Y": 0,
 						"Ang": 0,
-						"Golpe_UID": -1
+						"Golpe_UID": -1,
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -4398,12 +4449,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 420,
-						"y": 620,
-						"width": 108,
-						"height": 126,
+						"x": 420.0,
+						"y": 620.0,
+						"width": 108.0,
+						"height": 126.0,
 						"originX": 0.5,
-						"originY": 0.55,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -4445,14 +4496,19 @@
 						"Regen_T": 0,
 						"Pressa_T": 0,
 						"Vida_Max": 0,
-						"Elo": 0,
 						"Fase": 0,
 						"T": 0,
 						"Recarga": 1.2,
 						"Alvo_X": 0,
 						"Alvo_Y": 0,
 						"Ang": 0,
-						"Golpe_UID": -1
+						"Golpe_UID": -1,
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -4505,12 +4561,12 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1500,
-						"y": 620,
-						"width": 108,
-						"height": 126,
+						"x": 1500.0,
+						"y": 620.0,
+						"width": 108.0,
+						"height": 126.0,
 						"originX": 0.5,
-						"originY": 0.55,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,
@@ -4552,7 +4608,12 @@
 						"Regen_T": 0,
 						"Pressa_T": 0,
 						"Vida_Max": 0,
-						"Elo": 0
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -4605,9 +4666,9 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1500,
-						"y": 1300,
-						"width": 105,
+						"x": 1500.0,
+						"y": 1300.0,
+						"width": 105.0,
 						"height": 99.53999999999999,
 						"originX": 0.5,
 						"originY": 0.5527426160337553,
@@ -4652,7 +4713,12 @@
 						"Regen_T": 0,
 						"Pressa_T": 0,
 						"Vida_Max": 0,
-						"Elo": 0
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -4705,8 +4771,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1180,
-						"y": 1180,
+						"x": 1180.0,
+						"y": 1180.0,
 						"width": 88,
 						"height": 90,
 						"originX": 0.5,
@@ -4736,7 +4802,7 @@
 					"instanceVariables": {
 						"Direcao": "",
 						"Fazendo_Emote": false,
-						"Dano_Base": 2,
+						"Dano_Base": 2.0,
 						"Velocidade_Ataque": 0.75,
 						"Velocidade_Movimento": 380
 					},
@@ -4780,8 +4846,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 1748,
+						"x": 960.0,
+						"y": 1748.0,
 						"width": 64,
 						"height": 64,
 						"originX": 0.5,
@@ -4816,11 +4882,11 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 990,
-						"y": 1748,
+						"x": 990.0,
+						"y": 1748.0,
 						"width": 64,
 						"height": 54,
-						"originX": 0.125,
+						"originX": 0.14814814814814814,
 						"originY": 0.46296296296296297,
 						"color": [
 							1,
@@ -4850,10 +4916,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 1880,
-						"width": 104,
-						"height": 30,
+						"x": 960.0,
+						"y": 1880.0,
+						"width": 104.0,
+						"height": 30.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -4892,10 +4958,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 1834,
-						"width": 104,
-						"height": 40,
+						"x": 960.0,
+						"y": 1834.0,
+						"width": 104.0,
+						"height": 40.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -4946,7 +5012,12 @@
 						"T": 0,
 						"Alvo_UID": -1,
 						"Elo_Tipo": 0,
-						"Elo_T": 0
+						"Elo_T": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -4999,10 +5070,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 1250,
-						"width": 108,
-						"height": 120,
+						"x": 960.0,
+						"y": 1250.0,
+						"width": 108.0,
+						"height": 120.0,
 						"originX": 0.5,
 						"originY": 0.6,
 						"color": [
@@ -5054,7 +5125,12 @@
 						"Varre": 1,
 						"Casa_X": 435,
 						"Casa_Y": 960,
-						"Ve": 0
+						"Ve": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -5107,10 +5183,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 435,
-						"y": 960,
-						"width": 96,
-						"height": 96,
+						"x": 435.0,
+						"y": 960.0,
+						"width": 96.0,
+						"height": 96.0,
 						"originX": 0.5,
 						"originY": 0.41,
 						"color": [
@@ -5162,7 +5238,12 @@
 						"Varre": 1,
 						"Casa_X": 1485,
 						"Casa_Y": 960,
-						"Ve": 0
+						"Ve": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
 					},
 					"behaviors": {
 						"ExploradorDeRotas": {
@@ -5215,10 +5296,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1485,
-						"y": 960,
-						"width": 96,
-						"height": 96,
+						"x": 1485.0,
+						"y": 960.0,
+						"width": 96.0,
+						"height": 96.0,
 						"originX": 0.5,
 						"originY": 0.41,
 						"color": [
@@ -5230,9 +5311,385 @@
 						"z": 0,
 						"angle": 0
 					}
+				},
+				{
+					"type": "Gato_Fenda",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 7416,
+					"sid": 639942551609101,
+					"tags": "",
+					"instanceVariables": {
+						"Vida": 9,
+						"Estado": "Fenda",
+						"VelocidadeBase": 150,
+						"CooldownPatrulha": 0,
+						"Atacando": false,
+						"Inimigo_TIpo": "Fenda",
+						"Contagem_Ataques": 0,
+						"Preso_X": 0,
+						"Preso_Y": 0,
+						"Preso_N": 0,
+						"Campeao": 0,
+						"Camp_X": 0,
+						"Camp_Y": 0,
+						"Escudo": 0,
+						"Furia_T": 0,
+						"Regen_T": 0,
+						"Pressa_T": 0,
+						"Vida_Max": 0,
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Lado": 0,
+						"CX": 746,
+						"CY": 956,
+						"Ang": 0,
+						"Sentido": 1,
+						"Fase": 0,
+						"T": 0,
+						"Furia": 0,
+						"Par": 7417,
+						"TiroT": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
+					},
+					"behaviors": {
+						"ExploradorDeRotas": {
+							"properties": {
+								"cell-size": 30,
+								"cell-border": -1,
+								"obstacles": "solids",
+								"max-speed": 150,
+								"acceleration": 1000,
+								"deceleration": 2000,
+								"rotate-speed": 135,
+								"rotate-object": false,
+								"diagonals": true,
+								"direct-movement": "to-destination",
+								"enabled": true
+							}
+						},
+						"CampoDeVisão": {
+							"properties": {
+								"obstacles": "solids",
+								"range": 700,
+								"cone-of-view": 360,
+								"use-collision-cells": true
+							}
+						},
+						"Piscar": {
+							"properties": {}
+						},
+						"Cronômetro": {
+							"properties": {}
+						},
+						"MoverPara": {
+							"properties": {
+								"max-speed": 200,
+								"acceleration": 600,
+								"deceleration": 600,
+								"rotate-speed": 0,
+								"set-angle": true,
+								"stop-on-solids": false,
+								"enabled": true
+							}
+						},
+						"Interpolação": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 936,
+						"y": 956,
+						"width": 104,
+						"height": 155,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Gato_Fenda",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 7417,
+					"sid": 634274584629700,
+					"tags": "",
+					"instanceVariables": {
+						"Vida": 9,
+						"Estado": "Fenda",
+						"VelocidadeBase": 150,
+						"CooldownPatrulha": 0,
+						"Atacando": false,
+						"Inimigo_TIpo": "Fenda",
+						"Contagem_Ataques": 0,
+						"Preso_X": 0,
+						"Preso_Y": 0,
+						"Preso_N": 0,
+						"Campeao": 0,
+						"Camp_X": 0,
+						"Camp_Y": 0,
+						"Escudo": 0,
+						"Furia_T": 0,
+						"Regen_T": 0,
+						"Pressa_T": 0,
+						"Vida_Max": 0,
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Lado": 1,
+						"CX": 746,
+						"CY": 956,
+						"Ang": 0,
+						"Sentido": 1,
+						"Fase": 0,
+						"T": 0,
+						"Furia": 0,
+						"Par": 7416,
+						"TiroT": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
+					},
+					"behaviors": {
+						"ExploradorDeRotas": {
+							"properties": {
+								"cell-size": 30,
+								"cell-border": -1,
+								"obstacles": "solids",
+								"max-speed": 150,
+								"acceleration": 1000,
+								"deceleration": 2000,
+								"rotate-speed": 135,
+								"rotate-object": false,
+								"diagonals": true,
+								"direct-movement": "to-destination",
+								"enabled": true
+							}
+						},
+						"CampoDeVisão": {
+							"properties": {
+								"obstacles": "solids",
+								"range": 700,
+								"cone-of-view": 360,
+								"use-collision-cells": true
+							}
+						},
+						"Piscar": {
+							"properties": {}
+						},
+						"Cronômetro": {
+							"properties": {}
+						},
+						"MoverPara": {
+							"properties": {
+								"max-speed": 200,
+								"acceleration": 600,
+								"deceleration": 600,
+								"rotate-speed": 0,
+								"set-angle": true,
+								"stop-on-solids": false,
+								"enabled": true
+							}
+						},
+						"Interpolação": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 556,
+						"y": 956,
+						"width": -104,
+						"height": 155,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Verme_Abismo",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Enterrado",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 7418,
+					"sid": 743578939672362,
+					"tags": "",
+					"instanceVariables": {
+						"Vida": 12,
+						"Estado": "Patrulhando",
+						"VelocidadeBase": 170,
+						"CooldownPatrulha": 0,
+						"Atacando": false,
+						"Inimigo_TIpo": "Verme",
+						"Contagem_Ataques": 0,
+						"Preso_X": 0,
+						"Preso_Y": 0,
+						"Preso_N": 0,
+						"Campeao": 0,
+						"Camp_X": 0,
+						"Camp_Y": 0,
+						"Escudo": 0,
+						"Furia_T": 0,
+						"Regen_T": 0,
+						"Pressa_T": 0,
+						"Vida_Max": 0,
+						"Elo": 0,
+						"Sino": 0,
+						"Contrato_T": 0,
+						"Escalado": 0,
+						"Fase": 0,
+						"T": 0,
+						"Cuspiu": 0,
+						"Marca_T": 0,
+						"Queima_T": 0
+					},
+					"behaviors": {
+						"ExploradorDeRotas": {
+							"properties": {
+								"cell-size": 30,
+								"cell-border": -1,
+								"obstacles": "solids",
+								"max-speed": 170,
+								"acceleration": 1000,
+								"deceleration": 2000,
+								"rotate-speed": 135,
+								"rotate-object": false,
+								"diagonals": true,
+								"direct-movement": "to-destination",
+								"enabled": true
+							}
+						},
+						"CampoDeVisão": {
+							"properties": {
+								"obstacles": "solids",
+								"range": 700,
+								"cone-of-view": 360,
+								"use-collision-cells": true
+							}
+						},
+						"Piscar": {
+							"properties": {}
+						},
+						"Cronômetro": {
+							"properties": {}
+						},
+						"MoverPara": {
+							"properties": {
+								"max-speed": 200,
+								"acceleration": 600,
+								"deceleration": 600,
+								"rotate-speed": 0,
+								"set-angle": true,
+								"stop-on-solids": false,
+								"enabled": true
+							}
+						},
+						"Interpolação": {
+							"properties": {
+								"enabled": true
+							}
+						}
+					},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 746,
+						"y": 956,
+						"width": 120,
+						"height": 160,
+						"originX": 0.5,
+						"originY": 0.875,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "Ponto_Bau",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 7341,
+					"sid": 618851936850161,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 952,
+						"y": 1196,
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
 				}
-			],
-			"sid": 606378657502498,
+			]
+		},
+		{
+			"name": "Altos",
+			"overriden": 0,
+			"sid": 292195327726899,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -5260,12 +5717,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Altos",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Obstaculo_Alto",
@@ -5293,17 +5745,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 620,
-						"y": 480,
-						"width": 104,
-						"height": 250,
+						"x": 620.0,
+						"y": 480.0,
+						"width": 104.0,
+						"height": 250.0,
 						"originX": 0.5,
 						"originY": 0.912,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -5335,17 +5787,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1300,
-						"y": 480,
-						"width": 104,
-						"height": 250,
+						"x": 1300.0,
+						"y": 480.0,
+						"width": 104.0,
+						"height": 250.0,
 						"originX": 0.5,
 						"originY": 0.912,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -5377,17 +5829,17 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 620,
-						"y": 1440,
-						"width": 104,
-						"height": 250,
+						"x": 620.0,
+						"y": 1440.0,
+						"width": 104.0,
+						"height": 250.0,
 						"originX": 0.5,
 						"originY": 0.912,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
@@ -5419,24 +5871,29 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1300,
-						"y": 1440,
-						"width": 104,
-						"height": 250,
+						"x": 1300.0,
+						"y": 1440.0,
+						"width": 104.0,
+						"height": 250.0,
 						"originX": 0.5,
 						"originY": 0.912,
 						"color": [
 							1,
 							1,
 							1,
-							1
+							1.0
 						],
 						"z": 0,
 						"angle": 0
 					}
 				}
-			],
-			"sid": 292195327726899,
+			]
+		},
+		{
+			"name": "Frente",
+			"overriden": 0,
+			"subLayers": [],
+			"sid": 639594570638996,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -5464,12 +5921,7 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Frente",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Frente_Abismo_Templo",
@@ -5489,10 +5941,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 960,
-						"y": 30,
-						"width": 1920,
-						"height": 60,
+						"x": 960.0,
+						"y": 30.0,
+						"width": 1920.0,
+						"height": 60.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5523,10 +5975,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 960,
+						"x": 960.0,
 						"y": 1875.5,
-						"width": 1920,
-						"height": 89,
+						"width": 1920.0,
+						"height": 89.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5557,10 +6009,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 20,
+						"x": 20.0,
 						"y": 945.5,
-						"width": 40,
-						"height": 1771,
+						"width": 40.0,
+						"height": 1771.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5591,10 +6043,10 @@
 					"showing": true,
 					"locked": true,
 					"world": {
-						"x": 1900,
+						"x": 1900.0,
 						"y": 945.5,
-						"width": 40,
-						"height": 1771,
+						"width": 40.0,
+						"height": 1771.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5607,77 +6059,12 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 639594570638996,
-			"effectTypes": [],
-			"isInitiallyVisible": true,
-			"isInitiallyInteractive": true,
-			"isHTMLElementsLayer": false,
-			"color": [
-				1,
-				1,
-				1,
-				1
-			],
-			"backgroundColor": [
-				0.3686274509803922,
-				0.3686274509803922,
-				0.3686274509803922,
-				1
-			],
-			"isTransparent": true,
-			"sampling": "auto",
-			"parallaxX": 1,
-			"parallaxY": 1,
-			"scaleRate": 1,
-			"forceOwnTexture": false,
-			"renderingMode": "3d",
-			"drawOrder": "z-order",
-			"useRenderCells": false,
-			"blendMode": "normal",
-			"zElevation": 0,
-			"global": false
+			]
 		},
 		{
 			"name": "Escuro",
 			"overriden": 0,
 			"subLayers": [],
-			"instances": [
-				{
-					"type": "Escuridao_Caverna",
-					"properties": {
-						"initially-visible": true,
-						"initial-animation": "Animation 1",
-						"initial-frame": 0,
-						"enable-collisions": false,
-						"live-preview": false
-					},
-					"uid": 5561,
-					"sid": 538715443136865,
-					"tags": "",
-					"instanceVariables": {},
-					"behaviors": {},
-					"materialSurfaceType": "smooth",
-					"showing": true,
-					"locked": false,
-					"world": {
-						"x": 960,
-						"y": 1748,
-						"width": 2560,
-						"height": 1440,
-						"originX": 0.5,
-						"originY": 0.5,
-						"color": [
-							1,
-							1,
-							1,
-							0.95
-						],
-						"z": 0,
-						"angle": 0
-					}
-				}
-			],
 			"sid": 723786717156739,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
@@ -5706,12 +6093,77 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
+			"global": false,
+			"instances": [
+				{
+					"type": "Escuridao_Caverna",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "Animation 1",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 5561,
+					"sid": 538715443136865,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 960.0,
+						"y": 1748.0,
+						"width": 2560.0,
+						"height": 1440.0,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							0.95
+						],
+						"z": 0,
+						"angle": 0
+					}
+				}
+			]
 		},
 		{
 			"name": "Brilhos",
 			"overriden": 0,
 			"subLayers": [],
+			"sid": 834431447394404,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
+				1
+			],
+			"isTransparent": true,
+			"sampling": "auto",
+			"parallaxX": 1,
+			"parallaxY": 1,
+			"scaleRate": 1,
+			"forceOwnTexture": false,
+			"renderingMode": "3d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false,
 			"instances": [
 				{
 					"type": "Brilho_Cristal",
@@ -5731,10 +6183,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 900,
-						"width": 420,
-						"height": 420,
+						"x": 960.0,
+						"y": 900.0,
+						"width": 420.0,
+						"height": 420.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5765,10 +6217,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 620,
-						"y": 380,
-						"width": 200,
-						"height": 200,
+						"x": 620.0,
+						"y": 380.0,
+						"width": 200.0,
+						"height": 200.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5799,10 +6251,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1300,
-						"y": 380,
-						"width": 200,
-						"height": 200,
+						"x": 1300.0,
+						"y": 380.0,
+						"width": 200.0,
+						"height": 200.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5833,10 +6285,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 620,
-						"y": 1340,
-						"width": 200,
-						"height": 200,
+						"x": 620.0,
+						"y": 1340.0,
+						"width": 200.0,
+						"height": 200.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5867,10 +6319,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1300,
-						"y": 1340,
-						"width": 200,
-						"height": 200,
+						"x": 1300.0,
+						"y": 1340.0,
+						"width": 200.0,
+						"height": 200.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5901,10 +6353,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 840,
-						"y": 180,
-						"width": 130,
-						"height": 130,
+						"x": 840.0,
+						"y": 180.0,
+						"width": 130.0,
+						"height": 130.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5935,10 +6387,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1080,
-						"y": 180,
-						"width": 130,
-						"height": 130,
+						"x": 1080.0,
+						"y": 180.0,
+						"width": 130.0,
+						"height": 130.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -5969,10 +6421,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 500,
-						"y": 400,
-						"width": 360,
-						"height": 260,
+						"x": 500.0,
+						"y": 400.0,
+						"width": 360.0,
+						"height": 260.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6003,10 +6455,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1400,
-						"y": 400,
-						"width": 360,
-						"height": 260,
+						"x": 1400.0,
+						"y": 400.0,
+						"width": 360.0,
+						"height": 260.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6037,10 +6489,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 960,
-						"width": 360,
-						"height": 260,
+						"x": 960.0,
+						"y": 960.0,
+						"width": 360.0,
+						"height": 260.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6071,10 +6523,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 500,
-						"y": 1300,
-						"width": 360,
-						"height": 260,
+						"x": 500.0,
+						"y": 1300.0,
+						"width": 360.0,
+						"height": 260.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6105,10 +6557,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1400,
-						"y": 1300,
-						"width": 360,
-						"height": 260,
+						"x": 1400.0,
+						"y": 1300.0,
+						"width": 360.0,
+						"height": 260.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6139,10 +6591,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 1600,
-						"width": 360,
-						"height": 260,
+						"x": 960.0,
+						"y": 1600.0,
+						"width": 360.0,
+						"height": 260.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6173,10 +6625,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 952,
-						"y": 560,
-						"width": 300,
-						"height": 520,
+						"x": 952.0,
+						"y": 560.0,
+						"width": 300.0,
+						"height": 520.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6207,10 +6659,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 960,
-						"y": 116,
-						"width": 300,
-						"height": 220,
+						"x": 960.0,
+						"y": 116.0,
+						"width": 300.0,
+						"height": 220.0,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -6223,8 +6675,12 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 834431447394404,
+			]
+		},
+		{
+			"name": "Cinema",
+			"overriden": 0,
+			"sid": 525746702360550,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
 			"isInitiallyInteractive": true,
@@ -6243,21 +6699,16 @@
 			],
 			"isTransparent": true,
 			"sampling": "auto",
-			"parallaxX": 1,
-			"parallaxY": 1,
-			"scaleRate": 1,
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 0,
 			"forceOwnTexture": false,
 			"renderingMode": "3d",
 			"drawOrder": "z-order",
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
-		},
-		{
-			"name": "Cinema",
-			"overriden": 0,
-			"subLayers": [],
+			"global": false,
 			"instances": [
 				{
 					"type": "Barra_Cinema",
@@ -6279,8 +6730,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 640,
-						"y": -32,
+						"x": 640.0,
+						"y": -32.0,
 						"width": 1280,
 						"height": 64,
 						"originX": 0.5,
@@ -6315,8 +6766,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 640,
-						"y": 752,
+						"x": 640.0,
+						"y": 752.0,
 						"width": 1280,
 						"height": 64,
 						"originX": 0.5,
@@ -6349,8 +6800,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1143,
-						"y": 752,
+						"x": 1143.0,
+						"y": 752.0,
 						"width": 234,
 						"height": 51,
 						"originX": 0.5,
@@ -6365,42 +6816,12 @@
 						"angle": 0
 					}
 				}
-			],
-			"sid": 525746702360550,
-			"effectTypes": [],
-			"isInitiallyVisible": true,
-			"isInitiallyInteractive": true,
-			"isHTMLElementsLayer": false,
-			"color": [
-				1,
-				1,
-				1,
-				1
-			],
-			"backgroundColor": [
-				0.3686274509803922,
-				0.3686274509803922,
-				0.3686274509803922,
-				1
-			],
-			"isTransparent": true,
-			"sampling": "auto",
-			"parallaxX": 0,
-			"parallaxY": 0,
-			"scaleRate": 0,
-			"forceOwnTexture": false,
-			"renderingMode": "3d",
-			"drawOrder": "z-order",
-			"useRenderCells": false,
-			"blendMode": "normal",
-			"zElevation": 0,
-			"global": false
+			]
 		},
 		{
 			"name": "HUD",
 			"overriden": 1,
 			"subLayers": [],
-			"instances": [],
 			"sid": 302143524864601,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
@@ -6429,13 +6850,13 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
+			"global": false,
+			"instances": []
 		},
 		{
 			"name": "Pause",
 			"overriden": 1,
 			"subLayers": [],
-			"instances": [],
 			"sid": 904985009868869,
 			"effectTypes": [],
 			"isInitiallyVisible": true,
@@ -6464,19 +6885,8 @@
 			"useRenderCells": false,
 			"blendMode": "normal",
 			"zElevation": 0,
-			"global": false
+			"global": false,
+			"instances": []
 		}
-	],
-	"sid": 212991488790517,
-	"nonworld-instances": [],
-	"effectTypes": [],
-	"width": 1920,
-	"height": 1920,
-	"unboundedScrolling": false,
-	"sampling": "auto",
-	"ambientLight": 0.03,
-	"vpX": 0.5,
-	"vpY": 0.5,
-	"projection": "perspective",
-	"eventSheet": "Logica_Principal"
+	]
 }

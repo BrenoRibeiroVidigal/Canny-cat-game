@@ -1,0 +1,176 @@
+{
+	"name": "Intro_Creditos",
+	"events": [
+		{
+			"eventType": "comment",
+			"text": "INTRO DE CRÉDITOS: a 1ª tela do jogo, antes do Menu. Tudo segue o relógio IC_T (segundos desde que a tela abriu). Tela 1 (camada Tela1: JOGO FEITO POR, Intro_Logo e BRENO RIBEIRO) aparece de 0 a 0,8 s e some de 3,2 a 4,0 s. Tela 2 (camada Tela2: aviso acadêmico e o selo Intro_PEGI) aparece de 4,2 a 5,0 s e some de 8,5 a 9,3 s. Em 9,5 s vai para o Menu. Enter, Espaço, Esc ou clique pulam direto para o Menu. O fade muda a opacidade da camada inteira, sem mexer em cada objeto."
+		},
+		{
+			"eventType": "variable",
+			"name": "IC_T",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 867998550338479
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 590309628187808
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 985338168926148,
+					"parameters": {
+						"variable": "IC_T",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-layer-opacity",
+					"objectClass": "System",
+					"sid": 610075353398244,
+					"parameters": {
+						"layer": "\"Tela1\"",
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "set-layer-opacity",
+					"objectClass": "System",
+					"sid": 177396911071055,
+					"parameters": {
+						"layer": "\"Tela2\"",
+						"opacity": "0"
+					}
+				}
+			],
+			"sid": 817991571100527
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 484514670974460
+				}
+			],
+			"actions": [
+				{
+					"id": "add-to-eventvar",
+					"objectClass": "System",
+					"sid": 621818204611181,
+					"parameters": {
+						"variable": "IC_T",
+						"value": "dt"
+					}
+				},
+				{
+					"id": "set-layer-opacity",
+					"objectClass": "System",
+					"sid": 705344271097458,
+					"parameters": {
+						"layer": "\"Tela1\"",
+						"opacity": "clamp(IC_T / 0.8, 0, 1) * (1 - clamp((IC_T - 3.2) / 0.8, 0, 1)) * 100"
+					}
+				},
+				{
+					"id": "set-layer-opacity",
+					"objectClass": "System",
+					"sid": 807345532342325,
+					"parameters": {
+						"layer": "\"Tela2\"",
+						"opacity": "clamp((IC_T - 4.2) / 0.8, 0, 1) * (1 - clamp((IC_T - 8.5) / 0.8, 0, 1)) * 100"
+					}
+				}
+			],
+			"sid": 121252804526312
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 575965558635859,
+					"parameters": {
+						"variable": "IC_T",
+						"comparison": 5,
+						"value": "9.5"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 158811269806731,
+					"parameters": {
+						"layout": "Menu"
+					}
+				}
+			],
+			"sid": 672522614626976
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 710024417482841,
+					"parameters": {
+						"key": 13
+					}
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 873482879987413,
+					"parameters": {
+						"key": 32
+					}
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Teclado",
+					"sid": 903951443764589,
+					"parameters": {
+						"key": 27
+					}
+				},
+				{
+					"id": "on-click",
+					"objectClass": "Mouse",
+					"sid": 908560804701999,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 949894627237926,
+					"parameters": {
+						"layout": "Menu"
+					}
+				}
+			],
+			"sid": 826462335399252,
+			"isOrBlock": true
+		}
+	],
+	"sid": 763347576481748
+}

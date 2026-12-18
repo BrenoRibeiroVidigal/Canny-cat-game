@@ -1,0 +1,227 @@
+{
+	"name": "Granada_Merc",
+	"plugin-id": "Sprite",
+	"sid": 997597726158607,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "X0",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 722115071163410
+		},
+		{
+			"name": "Y0",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 102839912353556
+		},
+		{
+			"name": "X1",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 910669514304982
+		},
+		{
+			"name": "Y1",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 200055077668282
+		},
+		{
+			"name": "T",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 298080457549366
+		},
+		{
+			"name": "Dur",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 453186208688525
+		},
+		{
+			"name": "Alt",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 514926133456997
+		},
+		{
+			"name": "Tipo",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 780095675908606
+		},
+		{
+			"name": "Fase",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 933220086108452
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 50,
+						"height": 54,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 2612445,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					}
+				],
+				"sid": 199951919962162,
+				"name": "HE",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 32,
+						"height": 72,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 3428296,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					}
+				],
+				"sid": 242963328050383,
+				"name": "Molotov",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 35,
+						"height": 68,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 7417493,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					}
+				],
+				"sid": 399665974815610,
+				"name": "Flash",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 38,
+						"height": 66,
+						"originX": 0.5,
+						"originY": 0.5,
+						"imageSpriteId": 1066445,
+						"collisionPoly": {
+							"points": [
+								0,
+								0,
+								1,
+								0,
+								1,
+								1,
+								0,
+								1
+							]
+						}
+					}
+				],
+				"sid": 653630764839227,
+				"name": "Smoke",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

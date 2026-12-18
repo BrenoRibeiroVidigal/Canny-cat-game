@@ -1,0 +1,154 @@
+{
+	"name": "Incensario_Aurum",
+	"plugin-id": "Sprite",
+	"sid": 917299125054958,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [
+		{
+			"name": "Lado",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 425353708074031
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 108,
+						"height": 138,
+						"originX": 0.5,
+						"originY": 0.04,
+						"imageSpriteId": 7687629,
+						"collisionPoly": {
+							"points": [
+								0.18,
+								0.3,
+								0.82,
+								0.3,
+								0.9,
+								0.62,
+								0.8,
+								0.86,
+								0.2,
+								0.86,
+								0.1,
+								0.62
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 108,
+						"height": 138,
+						"originX": 0.5,
+						"originY": 0.04,
+						"imageSpriteId": 5313324,
+						"collisionPoly": {
+							"points": [
+								0.18,
+								0.3,
+								0.82,
+								0.3,
+								0.9,
+								0.62,
+								0.8,
+								0.86,
+								0.2,
+								0.86,
+								0.1,
+								0.62
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 108,
+						"height": 138,
+						"originX": 0.5,
+						"originY": 0.04,
+						"imageSpriteId": 8884608,
+						"collisionPoly": {
+							"points": [
+								0.18,
+								0.3,
+								0.82,
+								0.3,
+								0.9,
+								0.62,
+								0.8,
+								0.86,
+								0.2,
+								0.86,
+								0.1,
+								0.62
+							]
+						}
+					},
+					{
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": "",
+						"width": 108,
+						"height": 138,
+						"originX": 0.5,
+						"originY": 0.04,
+						"imageSpriteId": 6502787,
+						"collisionPoly": {
+							"points": [
+								0.18,
+								0.3,
+								0.82,
+								0.3,
+								0.9,
+								0.62,
+								0.8,
+								0.86,
+								0.2,
+								0.86,
+								0.1,
+								0.62
+							]
+						}
+					}
+				],
+				"sid": 688194474585005,
+				"name": "Animation 1",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 8
+			}
+		],
+		"subfolders": []
+	}
+}
